@@ -1,0 +1,94 @@
+/* Phulkari: madder red, phulkari gold, marigold orange, khaddar cream. */
+.theme-punjabi {
+  --page: #4a0714; --bg: #f7ead2; --ink: #2b0a10; --muted: #6b4a3f; --accent: #9c1a2b; --line: #e8a317;
+  --card: #fdf5e6; --card-ink: #2b0a10; --btn: #9c1a2b; --btn-ink: #fff3dc;
+  --gold: #f4c04a; --marigold: #ef7d14;
+  --f-display: "Rozha One", Georgia, serif; --f-script: "Rozha One", Georgia, serif; --f-body: "Mukta Mahee", "Segoe UI", sans-serif; --f-deva: "Mukta Mahee", sans-serif;
+}
+html[data-theme="punjabi"] { --page: #4a0714; }
+.theme-punjabi .label { color: var(--accent); letter-spacing: .2em; }
+.theme-punjabi .deva { font-weight: 700; letter-spacing: .02em; }
+
+/* ---------- opener ---------- */
+.k-opener { perspective: 1100px; background: #5c0a1a; color: #fff3dc; }
+.k-ground { position: absolute; inset: -6%; background-size: cover; background-position: center; will-change: transform; }
+.k-reveal { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 0 26px; text-align: center; }
+.k-inv { font-family: var(--f-deva); font-weight: 700; font-size: 22px; color: var(--gold); }
+.k-kicker { margin-top: 6px; font-weight: 700; font-size: 13px; letter-spacing: .34em; text-transform: uppercase; color: var(--gold); }
+.k-names { margin: 0; font-family: var(--f-display); font-weight: 400; font-size: 76px; line-height: .95; color: #fff3dc; display: flex; flex-direction: column; align-items: center; text-shadow: 0 3px 0 #3a0610, 0 8px 22px rgba(0,0,0,.35); }
+.k-amp { font-size: 40px; line-height: 1.15; color: var(--gold); }
+.k-band { background-repeat: repeat-x; background-size: auto 100%; }
+.k-band-sm { width: 220px; height: 22px; margin: 10px 0 6px; border-radius: 3px; box-shadow: 0 0 0 2px rgba(244,192,74,.5); }
+.k-date { font-weight: 700; font-size: 19px; letter-spacing: .04em; }
+.k-city { color: #f3cfa6; }
+.k-opener .countdown { max-width: 320px; margin-top: 18px; gap: 16px; }
+/* Diamond tiles: the lozenge is phulkari's basic stitch unit. */
+.k-opener .countdown div { position: relative; padding: 16px 0 12px; }
+.k-opener .countdown div::before { content: ""; position: absolute; left: 50%; top: 50%; width: 56px; height: 56px; margin: -28px 0 0 -28px; transform: rotate(45deg); border: 1.5px solid var(--gold); background: rgba(58,6,16,.55); border-radius: 4px; }
+.k-opener .countdown b, .k-opener .countdown span { position: relative; }
+.k-opener .countdown b { font-size: 26px; color: var(--gold); }
+.k-opener .countdown span { font-size: 9px; letter-spacing: .14em; }
+
+.k-veil { position: absolute; inset: 0; z-index: 3; transform-origin: 50% 0; will-change: transform; }
+.k-cloth { position: absolute; inset: 0 0 26px; background-size: cover; background-position: center top; box-shadow: 0 18px 30px rgba(30,0,6,.55); }
+.k-fold { position: absolute; inset: 0 0 26px; background: linear-gradient(to bottom, rgba(40,4,10,0), rgba(40,4,10,.75)); opacity: 0; will-change: opacity; }
+.k-medal { position: absolute; left: 50%; top: 44%; width: 150px; height: 150px; margin: -75px 0 0 -75px; display: flex; align-items: center; justify-content: center; gap: 4px; border-radius: 50%; background: #5c0a1a; color: var(--gold); font-family: var(--f-display); font-size: 46px; line-height: 1; box-shadow: 0 0 0 5px var(--gold), 0 0 0 9px #5c0a1a, 0 0 0 11px var(--marigold), 0 14px 30px rgba(0,0,0,.5); will-change: transform, opacity; }
+.k-medal b { font-weight: 400; font-size: 24px; color: #fff3dc; }
+/* Phumman: the tassels at a phulkari's edge. */
+.k-tassels { position: absolute; left: 0; right: 0; bottom: 0; height: 30px; display: flex; justify-content: space-around; padding: 0 14px; }
+.k-tassels i { width: 12px; height: 30px; border-radius: 0 0 6px 6px; background: linear-gradient(var(--gold) 0 30%, var(--marigold) 30% 100%); box-shadow: inset 0 -6px 0 rgba(0,0,0,.18); }
+.k-tassels i:nth-child(3n+2) { background: linear-gradient(var(--gold) 0 30%, #c2185b 30% 100%); }
+.k-tassels i:nth-child(3n) { background: linear-gradient(var(--gold) 0 30%, #2e7d32 30% 100%); }
+.k-hint { position: absolute; left: 50%; bottom: 52px; z-index: 4; transform: translateX(-50%); padding: 9px 18px; border-radius: 999px; background: rgba(58,6,16,.88); border: 1px solid var(--gold); color: var(--gold); font-weight: 700; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; white-space: nowrap; animation: k-bob 1.8s ease-in-out infinite; }
+@keyframes k-bob { 50% { transform: translate(-50%, 6px); } }
+
+/* ---------- dividers and sections ---------- */
+.k-divider { height: 44px; overflow: hidden; background: var(--marigold); }
+.k-divider i { display: block; height: 100%; width: calc(100% + 160px); background-repeat: repeat-x; background-size: auto 100%; will-change: transform; }
+.theme-punjabi .t-blessings { background: var(--bg); }
+.theme-punjabi .t-blessings .h2 { color: var(--accent); }
+.theme-punjabi .t-names-inline { font-size: 46px; color: var(--accent); line-height: 1.1; }
+.theme-punjabi .t-amp { color: var(--marigold); }
+
+.theme-punjabi .t-events { background: #f1dfbf; }
+.theme-punjabi .t-deva-label { color: var(--marigold); font-size: 20px; }
+.theme-punjabi .ev { border-radius: 10px; padding: 0 0 22px; overflow: visible; background: var(--card); box-shadow: 0 16px 30px -18px rgba(74,7,20,.55); }
+/* Running stitch round each card, in phulkari floss colour. */
+.theme-punjabi .ev::after { content: ""; position: absolute; inset: 8px; border: 2px dashed rgba(232,163,23,.75); border-radius: 6px; pointer-events: none; }
+/* The peg it hangs from. */
+.theme-punjabi .ev::before { content: ""; position: absolute; left: 50%; top: -9px; width: 18px; height: 18px; margin-left: -9px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #ffe08a, var(--marigold) 60%, #8a3d00); box-shadow: 0 2px 4px rgba(0,0,0,.3); z-index: 2; }
+.k-ev-top { height: 34px; border-radius: 10px 10px 0 0; background-repeat: repeat-x; background-size: auto 100%; }
+.k-day { position: absolute; right: 18px; top: 46px; width: 54px; height: 54px; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1; color: #fff3dc; }
+.k-day::before { content: ""; position: absolute; inset: 6px; transform: rotate(45deg); background: var(--accent); border-radius: 4px; }
+.k-day b, .k-day span { position: relative; }
+.k-day b { font-family: var(--f-display); font-weight: 400; font-size: 20px; }
+.k-day span { font-size: 9px; letter-spacing: .12em; text-transform: uppercase; }
+.theme-punjabi .ev-body { padding: 16px 84px 0 24px; }
+.theme-punjabi .t-ev-name { margin: 2px 0 6px; font-family: var(--f-display); font-weight: 400; font-size: 28px; line-height: 1.15; color: var(--accent); }
+.theme-punjabi .t-ev-hi { display: block; font-family: var(--f-deva); font-weight: 700; font-size: 18px; color: var(--marigold); }
+.theme-punjabi .t-ev-date { color: var(--muted); font-size: 12px; }
+
+.theme-punjabi .t-story { background: var(--bg); }
+.theme-punjabi .photo { border: 3px solid var(--gold); }
+
+.theme-punjabi .t-venue { background: #2b050c url(assets/bagh-dark.webp) center / cover; color: #fff3dc; }
+.theme-punjabi .t-venue .h2 { color: var(--gold); }
+.theme-punjabi .t-venue .muted { color: #f3cfa6; }
+.theme-punjabi .t-venue .btn { background: var(--gold); color: #3a0610; }
+
+.theme-punjabi .t-rsvp { background: var(--bg); }
+.theme-punjabi .t-footer { background: #4a0714; color: #fff3dc; }
+.theme-punjabi .t-footer .h2 { color: var(--gold); }
+.theme-punjabi .t-footer .muted { color: #f3cfa6; }
+.theme-punjabi .t-footer-hi { color: var(--marigold); font-size: 22px; }
+.theme-punjabi .t-credit { background: #4a0714; color: #d9b7a0; }
+
+@media (prefers-reduced-motion: reduce) { .k-hint { animation: none; } }
+.theme-punjabi .t-footer .label { color: var(--marigold); }
+.theme-punjabi .t-credit { margin: 0; padding: 10px 26px; opacity: 1; }
+
+/* Divider drift, in step with the scroll (compositor) where the browser supports scroll-driven animations. */
+@supports (animation-timeline: view()) {
+  .k-divider i { animation: k-drift linear both; animation-timeline: view(); }
+  @keyframes k-drift { from { transform: translateX(0); } to { transform: translateX(-140px); } }
+}

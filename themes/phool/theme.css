@@ -1,0 +1,45 @@
+.theme-phool {
+  --page: #efe3d1; --bg: #f7efe3; --ink: #3b2420; --muted: #6e5a50; --accent: #a8402f; --line: #e2cdb4;
+  --card: #fffaf2; --card-ink: #3b2420; --btn: #a8402f; --btn-ink: #fffaf2;
+  --f-display: "Italiana", Georgia, serif; --f-script: "Parisienne", cursive; --f-body: "Jost", "Segoe UI", sans-serif;
+}
+html[data-theme="phool"] { --page: #efe3d1; }
+.theme-phool::before { content: ""; position: absolute; inset: 0; background: url(assets/chintz.webp) center / 420px; opacity: .05; pointer-events: none; }
+.theme-phool .label { color: #5f7a4e; }
+.theme-phool .h2 { font-size: 40px; }
+
+.p-opener { background: #e9dcc6; }
+.p-niche { position: absolute; inset: 0; background-size: cover; background-position: center; transform-origin: 50% 55%; will-change: transform; }
+.p-niche::after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse 48% 38% at 50% 56%, rgba(250,240,224,.88), rgba(250,240,224,.35) 70%, transparent 100%); }
+.p-center { position: absolute; inset: 0; z-index: 3; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; text-align: center; padding: 70px 70px 0; will-change: transform; }
+.p-inv { color: var(--accent); font-size: 17px; }
+.p-kicker { margin-top: 10px; font-size: 12px; font-weight: 600; letter-spacing: .26em; text-transform: uppercase; color: #5f7a4e; }
+.p-names { font-family: "Parisienne", cursive; font-size: 66px; line-height: 1.05; display: flex; flex-direction: column; align-items: center; color: #3b2420; }
+.p-and { font-family: "Italiana", serif; font-size: 20px; letter-spacing: .32em; text-transform: uppercase; color: var(--accent); margin: 2px 0; }
+.p-date { margin-top: 8px; font-family: "Italiana", serif; font-size: 21px; letter-spacing: .06em; }
+.p-city { font-size: 15px; color: var(--muted); }
+.p-opener .countdown { max-width: 250px; margin-top: 8px; gap: 4px; }
+.p-opener .countdown b { font-family: "Italiana", serif; font-size: 26px; color: var(--accent); }
+.p-opener .countdown span { font-size: 10px; }
+
+/* Shadow is baked into the images (a live drop-shadow re-rasterized every frame while these scale). Widths and offsets include the baked margin. */
+.p-fl { position: absolute; will-change: transform, opacity; }
+.p-fl1 { width: 274.3px; left: -82.2px; bottom: -72.2px; transform: rotate(-12deg); }
+.p-fl2 { width: 294px; right: -92px; bottom: -68px; transform: rotate(10deg); }
+.p-fl3 { width: 254px; left: -102px; top: -52px; transform: rotate(158deg); }
+.p-fl4 { width: 235.1px; right: -93.6px; top: -57.6px; transform: rotate(-160deg) scaleX(-1); }
+.p-petals { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.p-petal { position: absolute; top: -60px; opacity: 0; animation: p-fall 10s linear infinite; will-change: transform; }
+@keyframes p-fall { 0% { transform: translate(0,0) rotate(0); opacity: 0; } 8% { opacity: .95; } 100% { transform: translate(70px, 105svh) rotate(300deg); opacity: 0; } }
+.p-hint { position: absolute; left: 0; right: 0; bottom: 26px; text-align: center; font-size: 12px; font-weight: 600; letter-spacing: .26em; text-transform: uppercase; color: #5f7a4e; }
+
+.theme-phool .t-names-inline { font-size: 50px; line-height: 1.15; color: var(--accent); }
+.theme-phool .t-deva-label { color: var(--accent); font-size: 19px; }
+.theme-phool .ev { border: 1px solid var(--line); border-radius: 180px 180px 18px 18px; padding: 56px 24px 26px; text-align: center; box-shadow: 0 14px 30px -18px rgba(90,50,20,.35); }
+.theme-phool .p-finial { position: absolute; top: -22px; left: 50%; width: 52px; transform: translateX(-50%); filter: drop-shadow(0 4px 6px rgba(70,40,20,.25)); }
+.theme-phool .t-ev-name { font-family: "Parisienne", cursive; font-size: 44px; line-height: 1.1; color: var(--accent); }
+.theme-phool .t-ev-hi { display: block; font-size: 17px; color: var(--muted); }
+.theme-phool .t-ev-date { color: #5f7a4e; font-size: 12px; }
+.theme-phool .photo { background: #efe2cf; color: var(--muted); border: 1px solid var(--line); }
+.theme-phool .t-venue { background: #efe2cf; }
+.theme-phool .t-footer-hi { color: var(--accent); font-size: 24px; }

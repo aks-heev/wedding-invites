@@ -1,0 +1,19 @@
+{
+  "brand_name": "The Picnic Stories Invites",
+  "website": "https://invites.picnicstories.com",
+  "parent_brand": "The Picnic Stories (picnicstories.com), Gurugram: curated picnics and stays; 131 past customers",
+  "offering": "Done-for-you wedding invite websites: one link couples or their parents share on WhatsApp. Six designs drawn from Indian art (Darbar: carved Mughal doors that open; Phool: kalamkari floral arch; Utsav: rani-pink medallion and function cards; Boho: wax-sealed envelope; Phulkari: 1800s embroidered chunni lifting away, Gurmukhi function names; Jharokha: sandstone jali). Every function with date/time/place/dress code, Google Maps venue, live countdown, RSVP on WhatsApp in one tap, photos and a music track, family wording in traditional order with Hindi/Sanskrit lines, large text for elders. Customer edits details themselves any time, before and after going live.",
+  "price": "Rs 1,999 per wedding, paid once, for invites paid on or before 31 Dec 2026 (launch price). From 1 Jan 2027 Rs 3,999. Preview is free; pay only when happy. Not refundable once live.",
+  "pricing_rules": "Never show a crossed-out or 'was' price. The Rs 3,999 may only be stated as the price from 1 January. No invented urgency, counts, testimonials or customer numbers.",
+  "funnel": "Ad -> /start?design=<x> (form, ~5 min) -> private preview link instantly (pixel Lead) -> pay online via Razorpay (Purchase) -> link goes live for guests.",
+  "colors": {"primary": "#9E1B22 sindoor red", "ink": "#1A1714", "cream": "#F5F2EC", "gold": "#F7D58A", "amber": "#E9A114", "pink": "#F6DCDD"},
+  "typography": {"display": "Libre Caslon Display (serif)", "body": "Manrope (sans)", "hindi": "Tiro Devanagari Hindi (for शुभ विवाह)"},
+  "voice": ["warm", "plain-spoken", "traditional-but-modern"],
+  "voice_rules": "Owner rejects lyrical or feeling-asserting copy; state verifiable facts. No emojis-as-decoration, no hype words, no 'magical'. Indian English. Short sentences.",
+  "audience": {
+    "primary": "Couples aged 23-35 in India marrying in the next 1-4 months (Dec-Feb is peak wedding season), who send invites on WhatsApp",
+    "secondary": "Parents aged 45-60 who send the card to hundreds of relatives and want a simple, respectable digital card elders can read",
+    "pain_points": ["Printed cards are costly and slow, then forwarded as blurry photos anyway", "Guests ask again and again for dates, venue location and dress code across 4-6 functions", "Tracking who is coming is chaos across WhatsApp groups", "Generic Canva e-cards look cheap"]
+  },
+  "existing_assets": ["Reel 1080x1920, 22s: envelope opens -> Darbar doors -> countdown -> function cards fan out -> Phool arch -> end card 'Your wedding invite, made for you · Pick a design · ready in minutes · invites.picnicstories.com'. No price in it.", "Image darbar 9:16 and 4:5: red ground, 'Your wedding card, now a link.', Darbar phone", "Image parents 9:16 and 4:5: 'Sending the card to 400 relatives? Send one link.', Phulkari phone"]
+}

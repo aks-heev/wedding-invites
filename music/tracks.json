@@ -1,0 +1,44 @@
+[
+  {
+    "key": "sacred-india",
+    "label": "Sacred India · calm, temple bells",
+    "src": "music/sacred-india.mp3",
+    "credit": "\"Sacred India\" by Geoff Harvey (Purple Planet Music), CC BY 4.0"
+  },
+  {
+    "key": "bansuri",
+    "label": "Krishna Bansuri · flute, gentle",
+    "src": "music/bansuri.mp3",
+    "credit": "\"Krishna Bansuri\" by Alex Morgan, CC BY 4.0"
+  },
+  {
+    "key": "old-bollywood-strings",
+    "label": "Old Bollywood · strings and tabla",
+    "src": "music/old-bollywood-strings.mp3",
+    "credit": "\"Old Bollywood Cinematic With Strings and Tabla\" by Alex Morgan, CC BY 4.0"
+  },
+  {
+    "key": "bhangra",
+    "label": "Bhangra · dhol, high energy",
+    "src": "music/bhangra.mp3",
+    "credit": "\"Punjabi Bhangra Energy Short Burst\" by Alex Morgan, CC BY 4.0"
+  },
+  {
+    "key": "warm-percussion",
+    "label": "Warm percussion · festive",
+    "src": "music/warm-percussion.mp3",
+    "credit": "\"Indian Instrumental Music With Warm Percussion\" by Alex Morgan, CC BY 4.0"
+  },
+  {
+    "key": "mumbai-mood",
+    "label": "Mumbai Mood · upbeat",
+    "src": "music/mumbai-mood.mp3",
+    "credit": "\"Mumbai Mood\" by Geoff Harvey (Purple Planet Music), CC BY 4.0"
+  },
+  {
+    "key": "santoor-tabla",
+    "label": "Santoor and tabla · live recording",
+    "src": "music/santoor-tabla.mp3",
+    "credit": "\"Santoor and Tabla at Assi Ghat, Varanasi\" by Samuel Corwin, CC BY 4.0"
+  }
+]

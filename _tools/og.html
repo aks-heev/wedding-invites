@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>OG render</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Pinyon+Script&family=Parisienne&family=Italiana&family=Jost:wght@400;600&family=Yeseva+One&family=Outfit:wght@600;700&family=Tiro+Devanagari+Hindi&family=Cormorant+Garamond:ital,wght@1,500&family=Gloock&family=Figtree:wght@500;700&display=swap">
+<style>
+html,body{margin:0}
+.card{width:1200px;height:630px;position:relative;overflow:hidden;display:none}
+:target{display:block}
+.deva{font-family:"Tiro Devanagari Hindi",serif}
+/* Darbar */
+#darbar{background:#160b1f}
+#darbar .doors{position:absolute;left:0;top:0;height:630px;width:520px;display:flex}
+#darbar .doors img{height:630px;width:260px;object-fit:cover;object-position:center 30%}
+#darbar .doors img:first-child{object-position:right 30%}
+#darbar .doors img:last-child{object-position:left 30%}
+#darbar .r{position:absolute;left:520px;right:0;top:0;bottom:0;background:linear-gradient(90deg,rgba(22,11,31,.6),rgba(22,11,31,.92)),url(../themes/darbar/assets/durbar.webp) center/cover;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#f3dfae;gap:10px}
+#darbar .k{font-family:Cinzel,serif;letter-spacing:.3em;font-size:22px;color:#d9b25f}
+#darbar .t{font-family:"Pinyon Script",cursive;font-size:104px;line-height:1;color:#f1d899}
+#darbar .s{font-family:Cinzel,serif;font-size:24px;letter-spacing:.12em;color:#efe3c6}
+/* Phool */
+#phool{background:#e9dcc6 url(../themes/phool/assets/niche.webp) center 40%/cover}
+#phool::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 40% 55% at 50% 52%,rgba(250,240,224,.94),rgba(250,240,224,.5) 70%,transparent)}
+#phool .f{position:absolute;z-index:1}
+#phool .c{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#3b2420;gap:6px}
+#phool .k{font-family:Jost,sans-serif;font-weight:600;letter-spacing:.28em;font-size:18px;color:#5f7a4e}
+#phool .t{font-family:Parisienne,cursive;font-size:96px;line-height:1.05}
+#phool .s{font-family:Italiana,serif;font-size:28px;letter-spacing:.1em;color:#a8402f}
+/* Utsav */
+#utsav{background:#9e0f47 repeating-linear-gradient(45deg,rgba(255,255,255,.05) 0 16px,transparent 16px 32px)}
+#utsav .band{position:absolute;left:0;right:0;top:0;height:70px;background:url(../themes/utsav/assets/boteh-band.webp) left center/auto 100% repeat-x}
+#utsav .med{position:absolute;left:60px;top:105px;width:470px;height:470px}
+#utsav .plaque{position:absolute;left:150px;top:195px;width:290px;height:290px;border-radius:50%;background:#fff4e2;border:10px solid #f2a100;box-shadow:0 0 0 6px #0b5e45;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#b0124f;text-align:center}
+#utsav .plaque .d{font-size:30px;color:#0b5e45}
+#utsav .plaque .n{font-family:"Yeseva One",serif;font-size:46px;line-height:1.05}
+#utsav .c{position:absolute;left:600px;right:60px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;gap:14px;color:#fff4e2}
+#utsav .t{font-family:"Yeseva One",serif;font-size:74px;line-height:1.02}
+#utsav .s{font-family:Outfit,sans-serif;font-weight:700;letter-spacing:.24em;font-size:20px;color:#ffd166}
+/* Phulkari */
+#punjabi{background:#5c0a1a url(../themes/punjabi/assets/bagh.webp) center/cover}
+#punjabi::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(60,6,16,.1) 30%,rgba(60,6,16,.92) 62%)}
+#punjabi .m{position:absolute;left:150px;top:165px;width:300px;height:300px;border-radius:50%;background:#5c0a1a;color:#f4c04a;z-index:2;display:flex;align-items:center;justify-content:center;font-family:"Rozha One",serif;font-size:96px;box-shadow:0 0 0 10px #f4c04a,0 0 0 18px #5c0a1a,0 0 0 22px #ef7d14,0 24px 50px rgba(0,0,0,.5)}
+#punjabi .c{position:absolute;left:640px;right:50px;top:0;bottom:0;z-index:2;display:flex;flex-direction:column;justify-content:center;gap:14px;color:#fff3dc}
+#punjabi .k{font-family:"Mukta Mahee",sans-serif;font-weight:700;font-size:30px;color:#f4c04a}
+#punjabi .t{font-family:"Rozha One",serif;font-size:76px;line-height:1}
+#punjabi .s{font-family:"Mukta Mahee",sans-serif;font-weight:700;letter-spacing:.2em;font-size:20px;color:#f3cfa6}
+/* Jharokha */
+#jharokha{background:#16244c url(../themes/jharokha/assets/navy.webp) center/200px auto}
+#jharokha img.jali{position:absolute;left:70px;top:-40px;width:500px;height:710px;object-fit:cover}
+#jharokha .c{position:absolute;left:620px;right:50px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;gap:12px;color:#f6ead0}
+#jharokha .k{font-family:"Mukta Mahee",sans-serif;font-weight:700;letter-spacing:.24em;font-size:20px;color:#c9a24b}
+#jharokha .t{font-family:"Great Vibes",cursive;font-size:96px;line-height:1;color:#fbf4e6}
+#jharokha .s{font-family:"Cormorant Garamond",serif;font-size:32px;color:#e9d9b4}
+/* Home */
+#home{background:#1d1219;color:#f6ead6}
+#home .c{position:absolute;left:56px;top:0;bottom:0;width:430px;display:flex;flex-direction:column;justify-content:center;gap:18px}
+#home .k{font-family:Figtree,sans-serif;font-weight:700;letter-spacing:.22em;font-size:18px;color:#d9b25f}
+#home .t{font-family:Gloock,serif;font-size:50px;line-height:1.04}
+#home .s{font-family:Figtree,sans-serif;font-weight:500;font-size:24px;color:#d8c8b4}
+#home .phones{position:absolute;right:28px;top:40px;display:flex;gap:18px;align-items:flex-start}
+#home .phones img{width:140px;height:303px;object-fit:cover;object-position:top;border-radius:22px;border:6px solid #2e2128;box-shadow:0 20px 40px rgba(0,0,0,.45)}
+#home .phones img:nth-child(2){margin-top:110px}
+#home .phones img:nth-child(3){margin-top:40px}
+#home .phones img:nth-child(4){margin-top:150px}
+#boho{background:#2a1d16 url(../themes/boho/assets/tree.webp) center 40%/cover}
+#boho::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(30,18,12,.15),rgba(30,18,12,.85) 60%)}
+#boho .seal{position:absolute;left:150px;top:175px;width:280px;height:280px;z-index:2;filter:drop-shadow(0 14px 18px rgba(0,0,0,.5))}
+#boho .c{position:absolute;left:560px;right:60px;top:0;bottom:0;z-index:2;display:flex;flex-direction:column;justify-content:center;gap:12px;color:#fbf3e6}
+#boho .k{font-family:Jost,sans-serif;font-weight:600;letter-spacing:.3em;font-size:20px;color:#e7d6bf}
+#boho .t{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:92px;line-height:1}
+#boho .s{font-family:"Cormorant Garamond",serif;font-size:30px;color:#f2c9a8}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta+Mahee:wght@700&family=Great+Vibes&family=Cormorant+Garamond&display=swap">
+</head>
+<body>
+<div class="card" id="darbar">
+  <div class="doors"><img src="../themes/darbar/assets/door-left.webp" alt=""><img src="../themes/darbar/assets/door-right.webp" alt=""></div>
+  <div class="r"><p class="deva" style="margin:0;font-size:28px;color:#d9b25f">॥ शुभ विवाह ॥</p><p class="k" style="margin:0">You are invited</p><p class="t" style="margin:0">to our wedding</p><p class="s" style="margin:0">Open the invitation</p></div>
+</div>
+<div class="card" id="phool">
+  <img class="f" src="../themes/phool/assets/flower-pink.webp" alt="" style="left:-69.8px;top:-99.8px;width:339.6px">
+  <img class="f" src="../themes/phool/assets/flower-dianthus.webp" alt="" style="right:-58.9px;bottom:-158.9px;width:357.9px">
+  <img class="f" src="../themes/phool/assets/flower-geranium.webp" alt="" style="right:3px;top:-187px;width:294px;transform:rotate(160deg)">
+  <div class="c"><p class="deva" style="margin:0;font-size:26px;color:#a8402f">शुभ विवाह</p><p class="k" style="margin:0">YOU ARE INVITED</p><p class="t" style="margin:0">to our wedding</p><p class="s" style="margin:0">Open the invitation</p></div>
+</div>
+<div class="card" id="utsav">
+  <div class="band"></div>
+  <img class="med" src="../themes/utsav/assets/medallion.webp" alt="">
+  <div class="plaque"><span class="deva d">शुभ विवाह</span><span class="n">You are<br>invited</span></div>
+  <div class="c"><p class="s" style="margin:0">WEDDING INVITATION</p><p class="t" style="margin:0">Join us for the celebrations</p><p class="s" style="margin:0;color:#fff4e2;letter-spacing:.06em;font-weight:600">Open the invitation</p></div>
+</div>
+<div class="card" id="home">
+  <div class="c"><p class="k" style="margin:0">THE PICNIC STORIES INVITES</p><p class="t" style="margin:0">Your wedding invite as a website, made for you</p><p class="s" style="margin:0">RSVP on WhatsApp · see yours instantly</p></div>
+  <div class="phones"><img src="../landing/darbar.webp" alt=""><img src="../landing/phool.webp" alt=""><img src="../landing/utsav.webp" alt=""><img src="../landing/boho.webp" alt=""></div>
+</div>
+<div class="card" id="punjabi">
+  <div class="m">&amp;</div>
+  <div class="c"><p class="k" style="margin:0">ਵਿਆਹ ਦਾ ਸੱਦਾ</p><p class="t" style="margin:0">You are invited</p><p class="s" style="margin:0">TAP TO OPEN THE INVITATION</p></div>
+</div>
+<div class="card" id="jharokha">
+  <img class="jali" src="../themes/jharokha/assets/jali.webp" alt="">
+  <div class="c"><p class="k" style="margin:0">YOU ARE INVITED</p><p class="t" style="margin:0">to our wedding</p><p class="s" style="margin:0">Step through the jali to open</p></div>
+</div>
+<div class="card" id="boho">
+  <img class="seal" src="../themes/boho/assets/seal.webp" alt="">
+  <div class="c"><p class="k" style="margin:0">YOU ARE INVITED</p><p class="t" style="margin:0">to our wedding</p><p class="s" style="margin:0">Tap to open the invitation</p></div>
+</div>
+</body>
+</html>

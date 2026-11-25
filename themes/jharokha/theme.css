@@ -1,0 +1,79 @@
+/* Jharokha: cream arch on navy, gold rules, Mughal flower borders. */
+.theme-jharokha {
+  --page: #121e40; --bg: #fbf4e6; --ink: #1b2547; --muted: #5b5f73; --accent: #a8792b; --line: #d9b56a;
+  --card: #fdf8ee; --card-ink: #1b2547; --btn: #1b2a55; --btn-ink: #fbf4e6;
+  --navy: #16244c; --gold: #c9a24b;
+  --f-display: "Cormorant Garamond", Georgia, serif; --f-script: "Great Vibes", cursive; --f-body: "Cormorant Garamond", Georgia, serif; --f-deva: "Mukta Mahee", sans-serif;
+  font-size: 19px;
+}
+html[data-theme="jharokha"] { --page: #121e40; }
+.theme-jharokha .h2 { font-weight: 600; letter-spacing: .01em; }
+.theme-jharokha .label { color: var(--accent); }
+.theme-jharokha .deva { font-weight: 700; }
+
+/* ---------- opener ---------- */
+.j-opener { background-color: var(--navy); background-size: 200px auto; display: flex; align-items: center; justify-content: center; color: var(--ink); }
+.j-flora { position: absolute; top: 0; bottom: 0; width: 46px; background-size: 100% auto; background-repeat: repeat-y; will-change: transform; box-shadow: 0 0 0 1px rgba(201,162,75,.6); }
+.j-flora-l { left: 0; transform-origin: left; }
+.j-flora-r { right: 0; }
+.j-flora-r { transform: scaleX(-1); }
+.j-arch { position: relative; width: calc(100% - 112px); max-width: 330px; padding: 64px 18px 26px; text-align: center; background: var(--bg); border-radius: 170px 170px 14px 14px / 150px 150px 14px 14px;
+  box-shadow: inset 0 0 0 6px var(--bg), inset 0 0 0 7.5px var(--gold), inset 0 0 0 11px var(--bg), inset 0 0 0 12px var(--gold), 0 24px 50px rgba(5,10,30,.55);
+  display: flex; flex-direction: column; align-items: center; gap: 6px; will-change: transform; }
+.j-inv { font-family: var(--f-deva); font-weight: 700; font-size: 15px; color: var(--accent); line-height: 1.35; max-width: 22ch; }
+.j-names { margin: 6px 0 0; font-family: var(--f-script); font-weight: 400; font-size: 60px; line-height: .9; color: var(--navy); display: flex; flex-direction: column; align-items: center; }
+.j-names em { font-style: normal; font-size: 30px; color: var(--accent); margin: 4px 0; }
+.j-tag { font-size: 11px; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); margin-top: 6px; }
+.j-rule { display: flex; align-items: center; gap: 8px; margin: 4px 0; }
+.j-rule i { width: 46px; height: 1px; background: var(--gold); }
+.j-rule b { width: 7px; height: 7px; transform: rotate(45deg); background: var(--gold); }
+.j-date { font-weight: 700; font-size: 18px; letter-spacing: .03em; }
+.j-city { color: var(--muted); font-size: 16px; }
+.j-opener .countdown { margin-top: 10px; gap: 6px; }
+.j-opener .countdown div { border-top: 1px solid var(--gold); border-bottom: 1px solid var(--gold); padding: 8px 0 6px; }
+.j-opener .countdown b { font-size: 26px; font-weight: 600; color: var(--navy); }
+.j-opener .countdown span { font-family: "Mukta Mahee", sans-serif; font-size: 9px; color: var(--muted); }
+.j-jali { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 3; transform-origin: 50% 46%; will-change: transform, opacity; }
+.j-hint { position: absolute; left: 50%; bottom: 30px; z-index: 4; transform: translateX(-50%); padding: 9px 18px; border-radius: 999px; background: rgba(18,30,64,.9); border: 1px solid var(--gold); color: #f1dca8; font-family: "Mukta Mahee", sans-serif; font-weight: 700; font-size: 12px; letter-spacing: .16em; text-transform: uppercase; white-space: nowrap; animation: j-bob 1.8s ease-in-out infinite; }
+@keyframes j-bob { 50% { transform: translate(-50%, 6px); } }
+
+/* ---------- sections ---------- */
+.theme-jharokha .t-blessings { background: var(--bg); }
+.theme-jharokha .t-blessings .h2, .theme-jharokha .t-host { color: var(--navy); }
+.theme-jharokha .t-names-inline { font-size: 52px; color: var(--navy); line-height: 1.1; }
+.theme-jharokha .t-amp { color: var(--accent); }
+.theme-jharokha .t-message { font-style: italic; }
+
+.theme-jharokha .t-events { background: var(--navy) url(assets/navy.webp) center / 200px auto; color: #f6ead0; }
+.theme-jharokha .t-events .h2 { color: #f6ead0; }
+.theme-jharokha .t-deva-label { color: var(--gold); font-size: 19px; }
+.theme-jharokha .events { gap: 64px; margin-top: 46px; }
+.theme-jharokha .ev { text-align: center; padding: 70px 22px 24px; border-radius: 150px 150px 12px 12px / 120px 120px 12px 12px; background: var(--card);
+  box-shadow: inset 0 0 0 5px var(--card), inset 0 0 0 6px var(--gold), 0 20px 40px -20px rgba(0,0,0,.6); }
+.j-medal { position: absolute; left: 50%; top: -44px; width: 96px; height: 96px; margin-left: -48px; border-radius: 50%; overflow: hidden; background: var(--bg);
+  box-shadow: 0 0 0 4px var(--card), 0 0 0 5.5px var(--gold), 0 10px 20px rgba(0,0,0,.35); }
+.j-medal img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.theme-jharokha .t-ev-name { margin: 0 0 4px; font-size: 26px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--navy); }
+.theme-jharokha .t-ev-hi { display: block; font-family: var(--f-deva); font-size: 16px; letter-spacing: 0; text-transform: none; color: var(--accent); }
+.theme-jharokha .t-ev-date { color: var(--navy); font-family: var(--f-display); font-size: 17px; letter-spacing: .06em; }
+.theme-jharokha .ev .when { font-weight: 700; }
+.theme-jharokha .ev .note { font-style: italic; }
+.theme-jharokha .ev .dress { border-top-color: var(--line); }
+
+.theme-jharokha .t-story { background: var(--bg); }
+.theme-jharokha .photo { border: 2px solid var(--gold); }
+.theme-jharokha .t-venue { background: var(--bg); border-top: 1px solid var(--line); }
+.theme-jharokha .t-venue .h2 { color: var(--navy); }
+.theme-jharokha .facilities { border-top: 1px solid var(--line); padding-top: 16px; }
+.theme-jharokha .facilities li { color: var(--navy); }
+.theme-jharokha .facilities svg { color: var(--accent); }
+.theme-jharokha .t-rsvp { background: #f3e6cc; }
+.theme-jharokha .t-footer { background: var(--navy) url(assets/navy.webp) center / 200px auto; color: #f6ead0; }
+.theme-jharokha .t-footer .h2 { color: #f1dca8; }
+.theme-jharokha .t-footer .muted { color: #d8cfb8; }
+.theme-jharokha .t-footer .label { color: var(--gold); }
+.theme-jharokha .t-footer-hi { color: var(--gold); font-size: 21px; }
+.theme-jharokha .t-credit { margin: 0; padding: 10px 26px; background: var(--navy); color: #b9b3a2; opacity: 1; }
+
+@media (prefers-reduced-motion: reduce) { .j-hint { animation: none; } }
+.theme-jharokha .t-amp { font-size: .55em; vertical-align: middle; margin: 0 .15em; }

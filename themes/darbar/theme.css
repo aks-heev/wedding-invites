@@ -1,0 +1,68 @@
+.theme-darbar {
+  --page: #0c0611; --bg: #150b1e; --ink: #f6ebd4; --muted: #cdbba0; --accent: #d9b25f; --line: rgba(217,178,95,.4);
+  --card: #1f1029; --card-ink: #f6ebd4; --btn: #d9b25f; --btn-ink: #1a0d24;
+  --f-display: "Cinzel", Georgia, serif; --f-script: "Pinyon Script", cursive; --f-body: "Marcellus", Georgia, serif;
+}
+html[data-theme="darbar"] { --page: #0c0611; }
+.theme-darbar .gold { background: linear-gradient(100deg, #a8762a 0%, #f7df98 32%, #c9963c 52%, #f4d78a 74%, #b5832f 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.theme-darbar .h2 { font-size: 30px; letter-spacing: .05em; }
+.theme-darbar .label { color: var(--accent); font-family: "Cinzel", serif; letter-spacing: .26em; }
+
+.d-opener { perspective: 1300px; background: #0c0611; }
+.d-bg { position: absolute; inset: -4%; background-size: cover; background-position: center 30%; will-change: transform; }
+.d-dim { position: absolute; inset: 0; background: #000; opacity: .6; will-change: opacity; }
+.d-glow { position: absolute; inset: 0; background: radial-gradient(ellipse 60% 45% at 50% 48%, rgba(255,214,140,.55), rgba(255,180,90,.12) 45%, transparent 70%); opacity: 0; will-change: transform, opacity; }
+.d-reveal { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; text-align: center; padding: 0 28px; will-change: transform, opacity; }
+.d-inv { color: var(--accent); font-size: 20px; }
+.d-kicker { margin-top: 14px; font-family: "Cinzel", serif; font-size: 13px; letter-spacing: .32em; text-transform: uppercase; color: var(--accent); }
+.d-names { font-family: "Pinyon Script", cursive; font-size: 82px; line-height: .98; display: flex; flex-direction: column; align-items: center; text-shadow: 0 2px 10px rgba(0,0,0,.6); }
+.d-amp { font-size: 42px; line-height: 1.1; }
+.d-rule { display: flex; align-items: center; gap: 10px; margin: 6px 0; }
+.d-rule i { width: 54px; height: 1px; background: var(--accent); }
+.d-rule b { width: 8px; height: 8px; transform: rotate(45deg); background: var(--accent); }
+.d-date { font-family: "Cinzel", serif; font-size: 17px; letter-spacing: .08em; }
+.d-city { color: var(--muted); }
+.d-opener .countdown { max-width: 330px; margin-top: 14px; }
+.d-opener .countdown div { border: 1px solid var(--line); border-radius: 40px 40px 6px 6px; background: rgba(12,6,17,.72); }
+.d-opener .countdown b { color: #f4d78a; font-family: "Cinzel", serif; }
+
+.d-door { position: absolute; top: 0; bottom: 0; width: 50%; overflow: hidden; transform-style: preserve-3d; backface-visibility: hidden; box-shadow: 0 0 40px rgba(0,0,0,.6); will-change: transform; }
+.d-door img { width: 100%; height: 100%; object-fit: cover; }
+.d-left { left: 0; transform-origin: 0 50%; }
+.d-right { right: 0; transform-origin: 100% 50%; }
+.d-shade { position: absolute; inset: 0; opacity: .15; pointer-events: none; will-change: opacity; }
+.d-left .d-shade { background: linear-gradient(90deg, rgba(0,0,0,.2), rgba(0,0,0,.85)); }
+.d-right .d-shade { background: linear-gradient(270deg, rgba(0,0,0,.2), rgba(0,0,0,.85)); }
+.d-plaque { position: absolute; top: 46%; width: 58px; height: 58px; display: flex; align-items: center; justify-content: center; border-radius: 50%; font-family: "Pinyon Script", cursive; font-size: 38px; color: #3a2410; background: radial-gradient(circle at 35% 30%, #fbe6a6, #d6a648 45%, #8a5c1c 100%); box-shadow: inset 0 0 0 2px #c9963c, 0 0 0 4px rgba(12,6,17,.6), 0 0 0 5px #c9963c, 0 6px 16px rgba(0,0,0,.6); }
+.d-left .d-plaque { right: 10px; }
+.d-right .d-plaque { left: 10px; }
+.d-hint { position: absolute; left: 50%; bottom: 34px; transform: translateX(-50%); padding: 9px 18px; border-radius: 999px; background: rgba(12,6,17,.85); border: 1px solid var(--accent); color: #f4d78a; font-family: "Cinzel", serif; font-size: 12px; letter-spacing: .22em; text-transform: uppercase; white-space: nowrap; animation: d-bob 1.8s ease-in-out infinite; }
+@keyframes d-bob { 50% { transform: translate(-50%, 6px); } }
+
+.d-mantra { padding: 64px 30px; background: radial-gradient(ellipse at 50% 0%, #2a1538, #150b1e 70%); }
+.d-mantra p { color: var(--accent); font-size: 19px; line-height: 1.9; }
+
+.theme-darbar .t-blessings { padding-top: 110px; padding-bottom: 110px; }
+.theme-darbar .t-blessings::before, .theme-darbar .t-blessings::after { content: ""; position: absolute; left: 0; right: 0; height: 64px; background: url(assets/gold-margin.webp) center / cover; filter: brightness(.85) saturate(.9); }
+.theme-darbar .t-blessings::before { top: 0; -webkit-mask: linear-gradient(#000, transparent); mask: linear-gradient(#000, transparent); }
+.theme-darbar .t-blessings::after { bottom: 0; -webkit-mask: linear-gradient(transparent, #000); mask: linear-gradient(transparent, #000); }
+.theme-darbar .t-names-inline { font-size: 52px; line-height: 1.15; color: #f4d78a; }
+.theme-darbar .t-amp { font-size: .7em; }
+
+.theme-darbar .t-deva-label { color: var(--accent); font-size: 20px; }
+.theme-darbar .ev { background: linear-gradient(rgba(25,12,34,.88), rgba(25,12,34,.93)), url(assets/brocade.webp) center / 240px; border: 1px solid var(--line); border-radius: 130px 130px 8px 8px; padding: 92px 24px 26px; text-align: center; box-shadow: inset 0 0 0 6px rgba(25,12,34,.9), inset 0 0 0 7px rgba(217,178,95,.35); }
+.theme-darbar .d-day { position: absolute; top: 22px; left: 0; right: 0; display: flex; flex-direction: column; align-items: center; }
+.theme-darbar .d-day b { font-family: "Cinzel", serif; font-size: 40px; line-height: 1; font-weight: 600; }
+.theme-darbar .d-day span { font-family: "Cinzel", serif; font-size: 12px; letter-spacing: .24em; text-transform: uppercase; color: var(--muted); }
+.theme-darbar .t-ev-name { font-family: "Cinzel", serif; font-size: 25px; letter-spacing: .05em; margin: 4px 0; }
+.theme-darbar .t-ev-hi { font-size: 18px; color: var(--accent); letter-spacing: 0; }
+.theme-darbar .t-ev-date { font-size: 12px; }
+
+.theme-darbar .t-story { background: #1a0d24; }
+.theme-darbar .photo { background: #24122f; color: var(--muted); border: 1px solid var(--line); }
+.theme-darbar .t-venue { background: linear-gradient(rgba(21,11,30,.8), rgba(21,11,30,.95)), url(assets/durbar.webp) center / cover; }
+.theme-darbar .btn { background: linear-gradient(100deg, #b5832f, #f4d78a 45%, #c9963c); color: #1a0d24; }
+.theme-darbar .btn.ghost { background: transparent; color: #f4d78a; }
+.theme-darbar .t-footer { background: #0f0716; }
+.theme-darbar .t-footer-hi { color: var(--accent); font-size: 26px; }
+.theme-darbar .credit { background: #0f0716; margin: 0; }

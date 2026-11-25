@@ -1,0 +1,64 @@
+.theme-utsav {
+  --page: #6e0c36; --bg: #fff4e2; --ink: #2a0f1a; --muted: #6a4450; --accent: #b0124f; --line: #f2a100;
+  --card: #ffffff; --card-ink: #2a0f1a; --btn: #b0124f; --btn-ink: #fff4e2;
+  --f-display: "Yeseva One", Georgia, serif; --f-script: "Yeseva One", Georgia, serif; --f-body: "Outfit", "Segoe UI", sans-serif; --f-deva: "Yatra One", serif;
+}
+html[data-theme="utsav"] { --page: #6e0c36; }
+.theme-utsav .label { color: #0b5e45; }
+
+.u-opener { background: radial-gradient(ellipse at 50% 45%, #c2185b, #8e0e42 70%); perspective: 1100px; color: #fff4e2; }
+.u-opener::before { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(45deg, rgba(255,255,255,.04) 0 12px, transparent 12px 24px); }
+.u-toran { position: absolute; left: 0; right: 0; top: 0; z-index: 3; transform-origin: 50% 0; animation: u-sway 4s ease-in-out infinite; filter: drop-shadow(0 8px 10px rgba(60,0,20,.45)); will-change: transform; }
+@keyframes u-sway { 0%, 100% { transform: rotate(-1deg); } 50% { transform: rotate(1deg); } }
+.u-toran-band { height: 92px; background-size: auto 100%; background-repeat: repeat-x; background-position: center; clip-path: polygon(0 0, 100% 0, 100% 70%, 95% 100%, 90% 70%, 85% 100%, 80% 70%, 75% 100%, 70% 70%, 65% 100%, 60% 70%, 55% 100%, 50% 70%, 45% 100%, 40% 70%, 35% 100%, 30% 70%, 25% 100%, 20% 70%, 15% 100%, 10% 70%, 5% 100%, 0 70%); }
+.u-med-wrap { position: absolute; left: 50%; top: 45%; width: 520px; height: 520px; margin: -260px 0 0 -260px; transform-style: preserve-3d; will-change: transform; }
+.u-med { width: 100%; height: 100%; border-radius: 50%; animation: u-spin 140s linear infinite; box-shadow: 0 30px 60px rgba(60,0,20,.5); will-change: transform; }
+@keyframes u-spin { to { transform: rotate(360deg); } }
+.u-plaque { position: absolute; left: 50%; top: 45%; width: 240px; height: 240px; margin: -120px 0 0 -120px; border-radius: 50%; background: #fff4e2; color: #b0124f; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; box-shadow: 0 0 0 6px #f2a100, 0 0 0 9px #fff4e2, 0 0 0 12px #0b5e45, 0 18px 40px rgba(60,0,20,.5); will-change: transform; }
+.u-sv { font-size: 19px; color: #0b5e45; }
+.u-names { font-family: "Yeseva One", serif; font-size: 44px; line-height: 1; display: flex; flex-direction: column; align-items: center; }
+.u-weds { font-family: "Outfit", sans-serif; font-weight: 700; font-size: 12px; letter-spacing: .32em; text-transform: uppercase; color: #0b5e45; margin: 6px 0; }
+.u-foot { position: absolute; left: 0; right: 0; bottom: 70px; display: flex; flex-direction: column; align-items: center; gap: 2px; text-align: center; padding: 0 24px; }
+.u-date { font-weight: 700; font-size: 18px; letter-spacing: .04em; }
+.u-city { opacity: .85; }
+.u-opener .countdown { max-width: 300px; margin-top: 8px; }
+.u-opener .countdown div { background: rgba(255,244,226,.12); border-radius: 12px; }
+.u-opener .countdown b { color: #ffd166; font-family: "Yeseva One", serif; font-size: 28px; }
+.u-hint { position: absolute; left: 0; right: 0; bottom: 26px; text-align: center; font-size: 12px; font-weight: 700; letter-spacing: .26em; text-transform: uppercase; color: #ffd166; }
+
+.u-deck-sec { position: relative; height: 100svh; min-height: 640px; max-height: 960px; overflow: hidden; background: #0b5e45; background-image: radial-gradient(circle, rgba(255,209,102,.16) 1.6px, transparent 2px); background-size: 20px 20px; color: #fff4e2; perspective: 1200px; }
+.u-deck-head { position: absolute; left: 24px; right: 24px; top: 64px; text-align: center; }
+.u-deck-head .deva { color: #ffd166; font-size: 22px; }
+.u-deck-head h2 { font-family: "Yeseva One", serif; font-size: 32px; line-height: 1.1; }
+.u-deck { position: absolute; left: 50%; top: 52%; width: 0; height: 0; }
+.u-card { position: absolute; left: -66px; top: -100px; width: 132px; height: 204px; transform-style: preserve-3d; transform-origin: 50% 100%; }
+.u-face { position: absolute; inset: 0; border-radius: 14px; backface-visibility: hidden; -webkit-backface-visibility: hidden; overflow: hidden; box-shadow: 0 12px 26px rgba(0,0,0,.35); }
+.u-back { background-size: cover; background-position: center; transform: rotateY(180deg); border: 4px solid #fff4e2; }
+.u-front { background: #fff4e2; color: #2a0f1a; display: flex; flex-direction: column; }
+.u-band { background: #b0124f; color: #fff4e2; padding: 10px 12px 8px; display: flex; justify-content: space-between; align-items: baseline; }
+.u-card:nth-child(even) .u-band { background: #c77700; }
+.u-band b { font-family: "Yeseva One", serif; font-size: 28px; font-weight: 400; line-height: 1; }
+.u-band span { font-size: 12px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
+.u-cbody { padding: 12px; display: flex; flex-direction: column; gap: 2px; }
+.u-cbody h3 { font-family: "Yeseva One", serif; font-size: 21px; color: #b0124f; }
+.u-cbody .deva { font-size: 16px; color: #0b5e45; }
+.u-ct { font-weight: 700; margin-top: 6px; }
+.u-divider { height: 64px; background-size: auto 100%; background-repeat: repeat-x; }
+
+.theme-utsav .t-names-inline { font-family: "Yeseva One", serif; font-size: 44px; line-height: 1.1; color: var(--accent); }
+.theme-utsav .t-deva-label { color: var(--accent); font-size: 22px; }
+.theme-utsav .ev { border-radius: 16px; padding: 0 0 22px; overflow: hidden; box-shadow: 0 16px 30px -16px rgba(110,12,54,.45); border-top: 10px solid #f2a100; }
+.theme-utsav .ev:nth-child(even) { border-top-color: #b0124f; }
+.theme-utsav .ev-body { padding: 18px 22px 0; display: flex; flex-direction: column; gap: 4px; }
+.theme-utsav .t-ev-name { font-family: "Yeseva One", serif; font-size: 30px; color: var(--accent); }
+.theme-utsav .t-ev-hi { font-size: 18px; color: #0b5e45; }
+.theme-utsav .t-story { background: #ffe9c7; }
+.theme-utsav .photo { background: #fff4e2; color: var(--muted); border: 2px dashed #f2a100; }
+.theme-utsav .t-venue { background: #0b5e45; color: #fff4e2; }
+.theme-utsav .t-venue .muted { color: #cfe5da; }
+.theme-utsav .t-venue .t-deva-label { color: #ffd166; }
+.theme-utsav .t-venue .btn { background: #f2a100; color: #2a0f1a; }
+.theme-utsav .t-footer { background: #f2a100; }
+.theme-utsav .t-footer .muted { color: #4a2a10; }
+.theme-utsav .t-footer-hi { color: #8e0e42; font-size: 28px; }
+.theme-utsav .credit { background: #f2a100; margin: 0; color: #4a2a10; }

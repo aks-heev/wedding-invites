@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wedding Invite Websites, Made for You · The Picnic Stories Invites</title>
+<meta name="description" content="Your wedding invite as a website your guests open on their phones: functions, venue map, countdown and RSVP on WhatsApp. Ready the moment you fill in your details.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Picnic Stories Invites">
+<meta property="og:title" content="Your wedding invite as a website, made for you">
+<meta property="og:description" content="RSVP on WhatsApp, venue map, countdown. See yours straight away.">
+<meta property="og:url" content="https://invites.picnicstories.com/">
+<meta property="og:image" content="https://invites.picnicstories.com/og/home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#9E1B22">
+<link rel="icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital@0;1&family=Manrope:wght@400;500;600;700&family=Tiro+Devanagari+Hindi&display=swap">
+<style>
+/* Sindoor red hero, cream body, ink and gold accents. One column on phones; two from 701px. */
+:root {
+  --red: #9E1B22; --ink: #1A1714; --cream: #F5F2EC; --body: #4F463F; --rule: #DCD5CA;
+  --gold: #F7D58A; --amber: #E9A114; --pink: #F6DCDD; --dark-muted: #CFC6BA; --dark-rule: #3A342E;
+  --f-display: "Libre Caslon Display", Georgia, serif; --f-serif: "Libre Caslon Text", Georgia, serif;
+  --f-body: "Manrope", Arial, sans-serif; --f-hindi: "Tiro Devanagari Hindi", serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--cream); color: var(--ink); font-family: var(--f-body); font-size: 17px; line-height: 1.6; }
+a { color: var(--ink); }
+:focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; }
+h1, h2, h3 { margin: 0; font-weight: 400; text-wrap: balance; }
+p, ul, ol, dl, dd { margin: 0; }
+img { display: block; max-width: 100%; }
+.wrap { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 40px; }
+.kicker { font-size: 14px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--red); }
+.h2 { font-family: var(--f-display); font-size: 48px; line-height: 1.08; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 28px; border-radius: 6px; text-decoration: none; font-size: 16px; font-weight: 700; }
+.btn-white { background: #fff; color: var(--ink); }
+.btn-line { border: 1.5px solid #fff; color: #fff; }
+section { padding: 96px 0; }
+
+/* Hero */
+.hero { background: var(--red); color: #fff; overflow: hidden; }
+.top { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 76px; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #fff; font-family: var(--f-serif); font-size: 19px; line-height: 1.2; }
+.brand img { width: 36px; height: 36px; border-radius: 50%; }
+.brand i { color: var(--gold); }
+.nav { display: flex; align-items: center; gap: 32px; font-size: 15px; font-weight: 600; }
+.nav a { color: #fff; text-decoration: none; }
+.top .btn { min-height: 44px; padding: 0 22px; font-size: 15px; }
+.m-designs { display: none; color: #fff; font-size: 14px; font-weight: 700; min-height: 44px; align-items: center; padding: 0 4px; }
+.hero-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px; align-items: end; padding-top: 56px; }
+.hero-copy { display: flex; flex-direction: column; gap: 26px; padding-bottom: 96px; }
+.shubh { font-family: var(--f-hindi); font-size: 28px; color: var(--gold); line-height: 1.3; }
+.hero h1 { font-family: var(--f-display); font-size: 84px; line-height: 1; letter-spacing: -.01em; }
+.hero .lede { max-width: 500px; font-size: 19px; color: var(--pink); }
+.hero-act { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; }
+.hero-price { font-size: 15px; color: var(--pink); }
+.hero-price b { font-family: var(--f-serif); font-weight: 400; font-size: 28px; color: #fff; }
+.hero-phone { position: relative; height: 600px; }
+.hero-phone a { position: absolute; left: 50%; top: 24px; width: 300px; margin-left: -150px; border: 10px solid var(--ink); border-bottom: 0; border-radius: 40px 40px 0 0; overflow: hidden; background: var(--ink); box-shadow: 0 -16px 60px rgba(0,0,0,.28); }
+.hero-phone img { width: 100%; aspect-ratio: 300 / 649; object-fit: cover; object-position: top; }
+
+/* On the link */
+.dark { background: var(--ink); color: var(--cream); }
+.dark .kicker { color: var(--amber); }
+.sec-head { display: flex; flex-direction: column; gap: 12px; max-width: 720px; }
+.feat { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--dark-rule); margin-top: 48px; }
+.feat div { padding: 28px 28px 32px; border-bottom: 1px solid var(--dark-rule); display: flex; flex-direction: column; gap: 8px; }
+.feat div:nth-child(3n+1) { padding-left: 0; }
+.feat div:nth-child(3n) { padding-right: 0; }
+.feat div:not(:nth-child(3n+1)) { border-left: 1px solid var(--dark-rule); }
+.feat span { font-family: var(--f-serif); font-size: 22px; color: var(--amber); }
+.feat h3 { font-size: 19px; font-weight: 700; }
+.feat p, .dark .note { font-size: 16px; color: var(--dark-muted); }
+.dark .note { margin-top: 48px; font-size: 15px; }
+
+/* Designs */
+.designs-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; }
+.designs-head > p { max-width: 340px; font-size: 15px; color: var(--body); }
+.designs { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 20px; margin-top: 44px; }
+.design { display: flex; flex-direction: column; gap: 12px; text-decoration: none; color: var(--ink); }
+.design img { width: 100%; aspect-ratio: 300 / 649; object-fit: cover; object-position: top; border-radius: 14px; border: 1px solid var(--rule); }
+.design b { display: block; font-family: var(--f-serif); font-weight: 400; font-size: 20px; }
+.design small { display: block; font-size: 14px; line-height: 1.45; color: var(--body); }
+.design em { display: block; margin-top: 6px; font-style: normal; font-size: 14px; font-weight: 700; color: var(--red); }
+
+/* How it works */
+#how { border-top: 1px solid var(--rule); }
+.steps { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; margin-top: 44px; }
+.steps li { display: flex; flex-direction: column; gap: 12px; padding-top: 24px; border-top: 3px solid var(--ink); }
+.steps span { font-family: var(--f-display); font-size: 56px; line-height: 1; color: var(--red); }
+.steps h3 { font-size: 21px; font-weight: 700; }
+.steps p { color: var(--body); }
+
+/* Price */
+#price { background: var(--red); color: #fff; }
+.price-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px; align-items: start; }
+.price-grid > div { display: flex; flex-direction: column; gap: 16px; }
+#price .kicker { color: var(--gold); }
+.big { font-family: var(--f-display); font-size: 120px; line-height: 1; }
+.price-grid .acts { display: flex; flex-wrap: wrap; gap: 12px; padding-top: 12px; }
+.plist { list-style: none; padding: 0; border-top: 1px solid rgba(255,255,255,.35); }
+.plist li { padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,.35); }
+
+/* FAQ */
+.faq { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 56px; }
+.faq > div { display: flex; flex-direction: column; gap: 12px; }
+.faq dl { grid-column: span 2; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 40px; }
+.faq dt { font-weight: 700; font-size: 18px; }
+.faq dd { color: var(--body); margin-top: 6px; }
+
+footer { background: var(--ink); color: var(--dark-muted); padding: 48px 0; font-size: 14px; }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 20px; }
+footer a { color: var(--cream); }
+footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+footer .credit { flex-basis: 100%; }
+
+@media (max-width: 900px) {
+  .nav { display: none; }
+  .hero h1 { font-size: 60px; }
+  .designs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .feat, .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .feat div { padding: 24px 20px 28px !important; border-left: 0 !important; }
+  .feat div:nth-child(odd) { padding-left: 0 !important; }
+  .feat div:nth-child(even) { border-left: 1px solid var(--dark-rule) !important; }
+  .price-grid, .faq { grid-template-columns: minmax(0, 1fr); }
+  .faq dl { grid-column: auto; }
+}
+/* Phones: the red hero card, centred, with one invite rising from the bottom edge */
+@media (max-width: 700px) {
+  .wrap { padding: 0 20px; }
+  section { padding: 56px 0 60px; }
+  .top { height: 64px; }
+  .brand { font-size: 16px; gap: 10px; }
+  .brand img { width: 32px; height: 32px; }
+  .top .btn { display: none; }
+  .m-designs { display: inline-flex; }
+  .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 0; padding-top: 28px; text-align: center; }
+  .hero-copy { align-items: center; gap: 16px; padding: 0 4px; }
+  .shubh { font-size: 22px; }
+  .hero h1 { font-size: 44px; line-height: 1.04; }
+  .hero .lede { font-size: 16px; line-height: 1.55; }
+  .hero-act { flex-direction: column; width: 100%; gap: 14px; margin-top: 6px; }
+  .hero-act .btn { width: 100%; }
+  .hero-price { font-size: 14px; }
+  .hero-price b { font-size: 20px; }
+  .hero-phone { height: 300px; margin-top: 40px; }
+  .hero-phone a { top: 0; width: 210px; margin-left: -105px; border-width: 8px; border-radius: 30px 30px 0 0; }
+  .h2 { font-size: 34px; }
+  .feat, .steps, .faq dl { grid-template-columns: minmax(0, 1fr); }
+  .feat div:nth-child(n) { padding: 22px 0 24px !important; border-left: 0 !important; }
+  .hero .more { display: none; }
+  .feat, .designs, .steps { margin-top: 28px; }
+  .dark .note { margin-top: 28px; }
+  .designs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .big { font-size: 88px; }
+  .price-grid .acts .btn { flex: 1 1 100%; }
+}
+
+/* Sample preview: the invite inside a phone frame (wide screens only) */
+.pv { --g: #1A1714; --raised: #2A2420; --tx: #F5F2EC; --mu: #CFC6BA; --ln: #3A342E;
+  position: fixed; inset: 0; z-index: 100; margin: 0; padding: 0; width: 100%; height: 100%; max-width: none; max-height: none; border: 0; background: rgba(20, 14, 12, .84); backdrop-filter: blur(6px); color: var(--tx); }
+.pv[open] { display: flex; align-items: center; justify-content: center; gap: 48px; }
+.pv::backdrop { background: transparent; }
+.pv-side { width: 260px; display: flex; flex-direction: column; gap: 14px; }
+.pv-side .kicker { color: var(--amber); }
+.pv-side h3 { font-family: var(--f-display); font-size: 40px; line-height: 1.08; }
+.pv-side p { color: var(--mu); font-size: 15.5px; }
+.pv-side .btn { background: var(--red); color: #fff; min-height: 50px; }
+.pv-tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+.pv-tabs button { font: 600 14px var(--f-body); padding: 9px 14px; border-radius: 999px; border: 1px solid var(--ln); background: transparent; color: var(--tx); cursor: pointer; }
+.pv-tabs button[aria-pressed="true"] { background: var(--tx); color: var(--g); border-color: var(--tx); }
+.pv-full { font-size: 14px; font-weight: 600; color: var(--tx); }
+.pv-close { position: absolute; top: 18px; right: 18px; width: 48px; height: 48px; border-radius: 50%; border: 1px solid var(--ln); background: var(--raised); color: var(--tx); font-size: 24px; line-height: 1; cursor: pointer; }
+.pv-stage { width: calc(414px * var(--s, 1)); height: calc(868px * var(--s, 1)); flex: none; }
+.phone { width: 414px; height: 868px; transform: scale(var(--s, 1)); transform-origin: 0 0; position: relative; border-radius: 64px; background: #0d0d0f; padding: 12px; box-shadow: 0 0 0 2px #3a3a40, 0 0 0 5px #1b1b1f, 0 40px 80px rgba(0,0,0,.55); }
+.phone::before, .phone::after { content: ""; position: absolute; width: 4px; border-radius: 2px; background: #2b2b30; }
+.phone::before { left: -7px; top: 150px; height: 96px; }
+.phone::after { right: -7px; top: 200px; height: 120px; }
+.phone-screen { width: 390px; height: 844px; border-radius: 52px; overflow: hidden; background: #000; position: relative; }
+.phone-screen iframe { position: absolute; top: 54px; left: 0; width: 390px; height: 790px; border: 0; display: block; background: #fff; }
+.status { position: absolute; top: 0; left: 0; right: 0; height: 54px; display: flex; align-items: center; justify-content: space-between; padding: 6px 30px 0 46px; color: #fff; font: 600 16px/1 -apple-system, "SF Pro Text", Manrope, sans-serif; z-index: 1; }
+.status .sig { display: flex; gap: 6px; align-items: center; }
+.status .bat { width: 25px; height: 12px; border: 1.5px solid rgba(255,255,255,.55); border-radius: 4px; padding: 1.5px; } .status .bat i { display: block; height: 100%; width: 80%; background: #fff; border-radius: 1.5px; }
+.island { position: absolute; top: 11px; left: 50%; transform: translateX(-50%); width: 120px; height: 34px; border-radius: 20px; background: #000; z-index: 2; pointer-events: none; }
+.home-bar { position: absolute; bottom: 8px; left: 50%; transform: translateX(-50%); width: 134px; height: 5px; border-radius: 3px; background: rgba(255,255,255,.75); mix-blend-mode: difference; z-index: 2; pointer-events: none; }
+</style>
+<script src="/track.js" defer></script>
+</head>
+<body>
+
+<div class="hero" id="top">
+  <header class="wrap top">
+    <a class="brand" href="/"><img src="/logo.webp" alt="">The Picnic Stories <i>Invites</i></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#designs">Designs</a>
+      <a href="#how">How it works</a>
+      <a href="#price">Price</a>
+      <a href="#faq">Questions</a>
+    </nav>
+    <a class="btn btn-white" href="/start">Make your invite</a>
+    <a class="m-designs" href="#designs">Designs</a>
+  </header>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="shubh">शुभ विवाह</p>
+      <h1>Your wedding card, now a link.</h1>
+      <p class="lede">Guests open it on WhatsApp: every function, the venue on a map, a countdown and RSVP.<span class="more"> Your preview is ready the moment you fill the form. Pay only when it's right.</span></p>
+      <div class="hero-act">
+        <a class="btn btn-white" href="/start">Make your invite, free preview</a>
+        <p class="hero-price"><b data-price>₹1,999</b> per wedding<span data-launch>, launch price until 31&nbsp;December</span></p>
+      </div>
+    </div>
+    <div class="hero-phone">
+      <a href="/phool" aria-label="Open the Phool sample invite"><img src="/landing/phool.webp" alt="Phool design on a phone: floral arch" fetchpriority="high"></a>
+    </div>
+  </div>
+</div>
+
+<section class="dark" aria-labelledby="what">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">On the link</p>
+      <h2 class="h2" id="what">Everything a printed card can't do.</h2>
+    </div>
+    <div class="feat">
+      <div><span>01</span><h3>Every function</h3><p>Date, time, place and dress code for each one, from haldi to reception.</p></div>
+      <div><span>02</span><h3>Venue on the map</h3><p>One tap opens Google Maps. Add notes on parking and rooms for outstation family.</p></div>
+      <div><span>03</span><h3>RSVP on WhatsApp</h3><p>Guests reply in one tap, straight to the number you choose.</p></div>
+      <div><span>04</span><h3>A countdown</h3><p>Days, hours and minutes to the wedding, live on the page.</p></div>
+      <div><span>05</span><h3>Photos and music</h3><p>A few photos of the two of you, and a track from our list if you want one.</p></div>
+      <div><span>06</span><h3>Change it any time</h3><p>Names, dates, venue or photos, yourself, before and after it goes live.</p></div>
+    </div>
+    <p class="note">Your invite is hidden from search engines and stays online until three months after the wedding.</p>
+  </div>
+</section>
+
+<section id="designs" aria-labelledby="designs-h">
+  <div class="wrap">
+    <div class="designs-head">
+      <div class="sec-head">
+        <p class="kicker">The designs</p>
+        <h2 class="h2" id="designs-h">Open one on your phone and scroll it like a guest.</h2>
+      </div>
+      <p>The artwork comes from public-domain works in The Metropolitan Museum of Art's collection.</p>
+    </div>
+    <div class="designs">
+      <a class="design" href="/darbar"><img src="/landing/darbar.webp" alt="Darbar sample invite: carved palace doors" loading="lazy"><span><b>Darbar</b><small>Carved Mughal doors swing open onto a royal court painting.</small><em>Open the sample →</em></span></a>
+      <a class="design" href="/phool"><img src="/landing/phool.webp" alt="Phool sample invite: floral arch" loading="lazy"><span><b>Phool</b><small>A kalamkari arch; the flowers part as you scroll.</small><em>Open the sample →</em></span></a>
+      <a class="design" href="/utsav"><img src="/landing/utsav.webp" alt="Utsav sample invite: rani pink medallion" loading="lazy"><span><b>Utsav</b><small>A rani-pink medallion, then a deck of function cards.</small><em>Open the sample →</em></span></a>
+      <a class="design" href="/boho"><img src="/landing/boho.webp" alt="Boho sample invite: wax-sealed envelope" loading="lazy"><span><b>Boho</b><small>A wax-sealed envelope your guests tap to open.</small><em>Open the sample →</em></span></a>
+      <a class="design" href="/punjabi"><img src="/landing/punjabi.webp" alt="Phulkari sample invite: embroidered chunni" loading="lazy"><span><b>Phulkari</b><small>An 1800s phulkari lifts away like a chunni.</small><em>Open the sample →</em></span></a>
+      <a class="design" href="/jharokha"><img src="/landing/jharokha.webp" alt="Jharokha sample invite: sandstone jali" loading="lazy"><span><b>Jharokha</b><small>Step through a carved sandstone jali to a cream arch.</small><em>Open the sample →</em></span></a>
+    </div>
+  </div>
+</section>
+
+<section id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">How it works</p>
+      <h2 class="h2" id="how-h">From form to WhatsApp in one sitting.</h2>
+    </div>
+    <ol class="steps">
+      <li><span>1</span><h3>Fill in one form</h3><p>Your names, families, functions, venue and a design. Add photos and music if you like.</p></li>
+      <li><span>2</span><h3>See your preview straight away</h3><p>A private link opens the moment you submit. Only you can see it. Check every name, date and time.</p></li>
+      <li><span>3</span><h3>Pay and share</h3><p>Pay online and the same link goes live for your guests. We email you the link and your private edit link.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="price" aria-labelledby="price-h">
+  <div class="wrap price-grid">
+    <div>
+      <p class="kicker">Price<span data-launch> · launch offer</span></p>
+      <h2 class="big" id="price-h" data-price>₹1,999</h2>
+      <p style="font-size:19px">per wedding, paid once<span data-launch>, for invites paid on or before 31 December. From 1 January the price is <span data-regular>₹3,999</span></span>.</p>
+      <div class="acts">
+        <a class="btn btn-white" href="/start">Make your invite</a>
+        <a class="btn btn-line" href="https://wa.me/919773703982?text=Hi%2C%20I%27d%20like%20a%20wedding%20invite%20website%20(The%20Picnic%20Stories%20Invites)">Ask on WhatsApp</a>
+      </div>
+    </div>
+    <ul class="plist">
+      <li>Trying it is free: make your preview before you pay anything.</li>
+      <li>Live for your guests the moment you pay.</li>
+      <li>Edit names, dates, venue or photos any time.</li>
+      <li>Online until three months after the wedding.</li>
+      <li>Not refundable once live, which is why the preview is free.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faq-h">
+  <div class="wrap faq">
+    <div>
+      <p class="kicker">Questions</p>
+      <h2 class="h2" id="faq-h">Before you start</h2>
+    </div>
+    <dl>
+      <div><dt>Can I change details after paying?</dt><dd>Yes. Your private edit link works before and after the invite goes live.</dd></div>
+      <div><dt>Who can see the invite?</dt><dd>Anyone you send the link to. It is hidden from search engines.</dd></div>
+      <div><dt>How long does it stay online?</dt><dd>Until three months after the wedding date.</dd></div>
+      <div><dt>What if the wedding date moves?</dt><dd>Change the dates yourself through your edit link, at no cost.</dd></div>
+      <div><dt>How do guests RSVP?</dt><dd>A button opens WhatsApp with a reply ready for the number you give us.</dd></div>
+      <div><dt>Paid, but it isn't live?</dt><dd>Message us on WhatsApp. If we can't make it live within 48 hours of you telling us, you get a full refund.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>The Picnic Stories Invites, by <a href="https://www.picnicstories.com">The Picnic Stories</a>, Gurugram.</p>
+    <nav aria-label="Policies">
+      <a href="/terms">Terms</a>
+      <a href="/privacy">Privacy</a>
+      <a href="/refunds">Refunds and cancellation</a>
+      <a href="/delivery">Delivery</a>
+      <a href="/contact">Contact</a>
+    </nav>
+    <p class="credit">Artwork in the designs comes from public-domain works in The Metropolitan Museum of Art's Open Access collection.</p>
+  </div>
+</footer>
+
+<dialog class="pv" id="pv" aria-label="Sample invite preview">
+  <button class="pv-close" type="button" aria-label="Close preview" data-close>×</button>
+  <div class="pv-side">
+    <p class="kicker">Sample invite</p>
+    <h3 id="pv-name">Darbar</h3>
+    <p>Scroll inside the phone to see the invite the way your guests will.</p>
+    <div class="pv-tabs" role="group" aria-label="Design">
+      <button type="button" data-d="darbar">Darbar</button>
+      <button type="button" data-d="phool">Phool</button>
+      <button type="button" data-d="utsav">Utsav</button>
+      <button type="button" data-d="boho">Boho</button>
+      <button type="button" data-d="punjabi">Phulkari</button>
+      <button type="button" data-d="jharokha">Jharokha</button>
+    </div>
+    <a class="btn" id="pv-use" href="/start?design=darbar">Use this design</a>
+    <a class="pv-full" id="pv-full" href="/darbar">Open full screen ↗</a>
+  </div>
+  <div class="pv-stage"><div class="phone"><div class="phone-screen"><div class="status" aria-hidden="true"><span>9:41</span><span class="sig"><svg width="18" height="12" viewBox="0 0 18 12" fill="#fff"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><span class="bat"><i></i></span></span></div><div class="island" aria-hidden="true"></div><iframe id="pv-frame" title="Sample invite" src="about:blank"></iframe><div class="home-bar" aria-hidden="true"></div></div></div></div>
+</dialog>
+
+<script>
+(function () {
+  var dlg = document.getElementById("pv"), frame = document.getElementById("pv-frame");
+  var names = { darbar: "Darbar", phool: "Phool", utsav: "Utsav", boho: "Boho", punjabi: "Phulkari", jharokha: "Jharokha" };
+  var wide = window.matchMedia("(min-width: 700px)");
+  function fit() { var s = Math.min(1, (window.innerHeight - 48) / 868); dlg.style.setProperty("--s", s.toFixed(3)); }
+  function show(d) {
+    window.tpsTrack && window.tpsTrack("ViewContent", { content_name: d, content_category: "invite_design" });
+    frame.src = "/" + d + "?frame=1";
+    document.getElementById("pv-name").textContent = names[d];
+    document.getElementById("pv-full").href = "/" + d;
+    document.getElementById("pv-use").href = "/start?design=" + d;
+    dlg.querySelectorAll("[data-d]").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.d === d); });
+  }
+  document.querySelectorAll("a[href='/darbar'], a[href='/phool'], a[href='/utsav'], a[href='/boho'], a[href='/punjabi'], a[href='/jharokha']").forEach(function (a) {
+    if (a.id === "pv-full") return;
+    a.addEventListener("click", function (e) {
+      if (!wide.matches || typeof dlg.showModal !== "function") return;
+      e.preventDefault(); fit(); show(a.getAttribute("href").slice(1)); dlg.showModal();
+    });
+  });
+  dlg.querySelectorAll("[data-d]").forEach(function (b) { b.addEventListener("click", function () { show(b.dataset.d); }); });
+  dlg.querySelector("[data-close]").addEventListener("click", function () { dlg.close(); });
+  dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
+  dlg.addEventListener("close", function () { frame.src = "about:blank"; });
+  window.addEventListener("resize", fit);
+})();
+</script>
+
+<script>
+/* Price comes from the database (invite_pricing), the same source the payment uses, so the page can never show a
+   different price from the one charged. The launch offer ends by itself at 00:00 IST on 1 Jan 2027. */
+(function () {
+  var A = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imtmcml6Y2JobGZxaWxrYWR4ZmVtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTQ4MTcyMjAsImV4cCI6MjExMDM5MzIyMH0.TEnyFBQEAt6MagQuCFUFzQXqrAR329jpR4cRI1W4OL0";
+  fetch("https://kfrizcbhlfqilkadxfem.supabase.co/rest/v1/rpc/invite_pricing", { method: "POST",
+    headers: { apikey: A, Authorization: "Bearer " + A, "Content-Type": "application/json" }, body: "{}" })
+    .then(function (r) { return r.ok ? r.json() : null; }).then(function (p) {
+      if (!p || !p.amount_paise) return;
+      var f = function (n) { return "₹" + (n / 100).toLocaleString("en-IN"); };
+      document.querySelectorAll("[data-price]").forEach(function (e) { e.textContent = f(p.amount_paise); });
+      document.querySelectorAll("[data-regular]").forEach(function (e) { e.textContent = f(p.regular_paise); });
+      document.querySelectorAll("[data-launch]").forEach(function (e) { e.hidden = !p.is_launch; });
+      document.dispatchEvent(new CustomEvent("pricing", { detail: p }));
+    }).catch(function () {});
+})();
+</script>
+</body>
+</html>
