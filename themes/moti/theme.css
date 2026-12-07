@@ -30,17 +30,17 @@ html[data-theme="moti"] { --page: #3b1420; }
 
 /* Shared sections: the same embroidered silk runs through the whole page. Plain silk weave as the ground,
    with pieces of the cover's embroidery (pearl strand, lotuses) cut from the same image framing the sections. */
-.theme-moti { background: #efe5da url(assets/silk-plain.webp) 0 0 / 260px auto repeat; }
+.theme-moti { background: #f0e7db url(assets/silk-plain.webp) 0 0 / 280px auto repeat; }
 .theme-moti .sec > * { position: relative; z-index: 1; }
 .theme-moti .sec::before, .theme-moti .sec::after { content: ""; position: absolute; pointer-events: none; background-repeat: no-repeat; background-size: contain; z-index: 0; }
-.theme-moti .t-blessings { padding-top: 210px; }
-.theme-moti .t-blessings::before { left: 0; top: 0; width: 82%; height: 230px; background-image: url(assets/pearls-tl.webp); background-position: 0 0; }
-.theme-moti .t-blessings::after { right: -10px; bottom: -40px; width: 150px; height: 220px; background-image: url(assets/lotus-tr.webp); background-position: 100% 100%; opacity: .95; }
+.theme-moti .t-blessings { padding-top: 220px; padding-bottom: 120px; }
+.theme-moti .t-blessings::before { left: -20px; top: -10px; width: 84%; height: 250px; background-image: url(assets/pearls-tl.webp); background-position: 0 0; }
+.theme-moti .t-blessings::after { right: -16px; bottom: -6px; width: 120px; height: 170px; background-image: url(assets/lotus-tr.webp); background-position: 100% 100%; }
 .theme-moti .t-names-inline { font-size: 52px; line-height: 1.1; color: var(--accent); }
 .theme-moti .t-amp { font-family: "Playfair Display", serif; font-style: italic; font-size: .5em; color: #a8875a; }
 .theme-moti .t-deva-label { color: #a8875a; font-size: 18px; }
-.theme-moti .t-events { background: linear-gradient(rgba(244,226,224,.35), rgba(244,226,224,.35)); }
-.theme-moti .ev { background: rgba(255,251,246,.72) url(assets/silk-plain.webp) 0 0 / 220px auto repeat; background-blend-mode: screen; border-radius: 4px; padding: 40px 26px 26px; text-align: center;
+
+.theme-moti .ev { background: linear-gradient(rgba(255,252,247,.62), rgba(255,252,247,.62)), url(assets/silk-plain.webp) 40px 20px / 240px auto repeat; border-radius: 4px; padding: 40px 26px 26px; text-align: center;
   box-shadow: 0 1px 0 #fff inset, 0 -1px 0 rgba(120,80,60,.12) inset, 0 22px 36px -22px rgba(90,30,45,.5), 0 3px 8px -4px rgba(90,30,45,.25);
   outline: 1px solid #d9bf8f; outline-offset: -9px; }
 .theme-moti .ev::after { content: ""; position: absolute; inset: 12px; border: 1px solid rgba(201,169,110,.45); pointer-events: none; }
