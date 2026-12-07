@@ -4,9 +4,8 @@
   --f-display: "Gilda Display", Georgia, serif; --f-script: "Alex Brush", cursive; --f-body: "Karla", "Segoe UI", sans-serif;
 }
 html[data-theme="chikan"] { --page: #dfe9e1; }
-/* Muslin: a faint plain weave over the whole page. */
-.theme-chikan::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .5;
-  background: repeating-linear-gradient(0deg, rgba(120,140,128,.05) 0 1px, transparent 1px 3px), repeating-linear-gradient(90deg, rgba(120,140,128,.05) 0 1px, transparent 1px 3px); }
+/* Muslin: the same chikankari cloth as the cover runs through the whole page. */
+.theme-chikan { background: linear-gradient(rgba(252,252,247,.5), rgba(252,252,247,.5)), #eeefe9 url(assets/muslin-plain.webp) 0 0 / 240px auto repeat; }
 .theme-chikan .label { color: #8a7a62; }
 
 .ck-opener { background: #f3f2ec; }
@@ -28,19 +27,29 @@ html[data-theme="chikan"] { --page: #dfe9e1; }
 .ck-hint { position: absolute; left: 50%; bottom: 22px; transform: translateX(-50%); margin: 0; padding: 7px 14px 7px 18px; border-radius: 999px; background: rgba(250,250,246,.9); box-shadow: 0 2px 10px rgba(40,60,50,.12); white-space: nowrap; text-align: center; font-size: 11px; font-weight: 700; letter-spacing: .28em; text-transform: uppercase; color: #4f5d55; }
 @media (max-height: 760px) { .ck-names { font-size: 48px; } .ck-opener .countdown b { font-size: 20px; } }
 
+.theme-chikan .sec > * { position: relative; z-index: 1; }
+.theme-chikan .sec::before, .theme-chikan .sec::after { content: ""; position: absolute; pointer-events: none; background-repeat: no-repeat; z-index: 0; }
+.theme-chikan .t-blessings, .theme-chikan .t-rsvp { padding-top: 160px; }
+.theme-chikan .t-blessings::before, .theme-chikan .t-rsvp::before { left: 50%; top: 10px; width: 250px; height: 150px; margin-left: -125px; background: url(assets/spray-top.webp) 50% 50% / contain no-repeat; }
 .theme-chikan .t-names-inline { font-size: 54px; line-height: 1.1; color: var(--accent); }
 .theme-chikan .t-amp { font-family: "Gilda Display", serif; font-size: .4em; letter-spacing: .2em; }
 .theme-chikan .t-deva-label { color: var(--accent); font-size: 18px; }
-.theme-chikan .ev { background: linear-gradient(rgba(255,255,255,.72), rgba(255,255,255,.72)), url(assets/muslin.webp) 48% 50% / 320% auto; border-radius: 14px; padding: 44px 26px 26px; text-align: center; box-shadow: 0 16px 30px -22px rgba(50,80,62,.45); }
+.theme-chikan .t-events { padding-bottom: 170px; }
+.theme-chikan .t-events::after { left: 0; right: 0; bottom: 0; height: 160px; background: url(assets/hem-band.webp) 50% 100% / cover no-repeat; }
+.theme-chikan .ev { background: linear-gradient(rgba(255,255,255,.72), rgba(255,255,255,.72)), url(assets/muslin-plain.webp) 0 0 / 200px auto repeat; border-radius: 14px; padding: 44px 26px 26px; text-align: center;
+  box-shadow: 0 1px 0 #fff inset, 0 20px 34px -22px rgba(50,80,62,.55), 0 3px 8px -5px rgba(50,80,62,.3); }
 .theme-chikan .ev::before { content: ""; position: absolute; inset: 8px; border: 1.4px dashed #a9c0b1; border-radius: 9px; pointer-events: none; }
-.theme-chikan .ck-buti { position: absolute; top: -20px; left: 50%; width: 46px; height: 46px; margin-left: -23px; background: #fbfaf5; border-radius: 50%; padding: 4px; }
+.theme-chikan .ck-buti { position: absolute; top: -20px; left: 50%; width: 46px; height: 46px; margin-left: -23px; background: #fbfaf5; border-radius: 50%; padding: 4px; z-index: 2; box-shadow: 0 4px 10px -6px rgba(50,80,62,.5); }
 .theme-chikan .ev-body { display: flex; flex-direction: column; gap: 4px; align-items: center; }
 .theme-chikan .t-ev-date { color: #8a7a62; }
 .theme-chikan .t-ev-name { font-family: "Alex Brush", cursive; font-size: 44px; line-height: 1.1; color: var(--accent); }
 .theme-chikan .t-ev-hi { display: block; font-size: 16px; color: var(--muted); }
 .theme-chikan .photo { background: #eef3ee; color: var(--muted); border: 1.4px dashed #a9c0b1; }
-.theme-chikan .t-story { background: #f1f5ef; }
-.theme-chikan .t-venue { background: #e3ece5; }
-.theme-chikan .t-footer { background: #d9e7dd; }
+.theme-chikan .t-story { padding-bottom: 230px; }
+.theme-chikan .t-story::after { right: -6px; bottom: 0; width: 170px; height: 250px; background: url(assets/spray-left.webp) 100% 100% / contain no-repeat; transform: scaleX(-1); }
+.theme-chikan .t-venue { padding-top: 170px; background: linear-gradient(rgba(214,230,219,.55), rgba(214,230,219,.55)); }
+.theme-chikan .t-venue::before { left: 0; right: 0; top: 0; height: 160px; background: url(assets/hem-band.webp) 50% 100% / cover no-repeat; transform: scaleY(-1); }
+.theme-chikan .t-footer { padding-bottom: 170px; background: linear-gradient(rgba(205,224,211,.5), rgba(205,224,211,.5)); }
+.theme-chikan .t-footer::after { left: 0; right: 0; bottom: 0; height: 160px; background: url(assets/hem-band.webp) 50% 100% / cover no-repeat; }
 .theme-chikan .t-footer-hi { color: var(--accent); font-size: 24px; }
-.theme-chikan .credit { background: #d9e7dd; margin: 0; }
+.theme-chikan .credit { background: #e2ebe4; margin: 0; padding-top: 16px; }

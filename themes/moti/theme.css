@@ -28,22 +28,39 @@ html[data-theme="moti"] { --page: #3b1420; }
 .mo-hint { position: absolute; left: 0; right: 0; bottom: 18px; text-align: center; font-size: 11px; font-weight: 700; letter-spacing: .28em; text-transform: uppercase; color: #fff8f2; text-shadow: 0 1px 6px rgba(60,20,30,.6); }
 @media (max-height: 760px) { .mo-names { font-size: 44px; } .mo-foot { bottom: 50px; } }
 
-/* Shared sections */
+/* Shared sections: the same embroidered silk runs through the whole page. Plain silk weave as the ground,
+   with pieces of the cover's embroidery (pearl strand, lotuses) cut from the same image framing the sections. */
+.theme-moti { background: #efe5da url(assets/silk-plain.webp) 0 0 / 260px auto repeat; }
+.theme-moti .sec > * { position: relative; z-index: 1; }
+.theme-moti .sec::before, .theme-moti .sec::after { content: ""; position: absolute; pointer-events: none; background-repeat: no-repeat; background-size: contain; z-index: 0; }
+.theme-moti .t-blessings { padding-top: 210px; }
+.theme-moti .t-blessings::before { left: 0; top: 0; width: 82%; height: 230px; background-image: url(assets/pearls-tl.webp); background-position: 0 0; }
+.theme-moti .t-blessings::after { right: -10px; bottom: -40px; width: 150px; height: 220px; background-image: url(assets/lotus-tr.webp); background-position: 100% 100%; opacity: .95; }
 .theme-moti .t-names-inline { font-size: 52px; line-height: 1.1; color: var(--accent); }
 .theme-moti .t-amp { font-family: "Playfair Display", serif; font-style: italic; font-size: .5em; color: #a8875a; }
 .theme-moti .t-deva-label { color: #a8875a; font-size: 18px; }
-.theme-moti .ev { background: linear-gradient(rgba(255,250,246,.78), rgba(255,250,246,.78)), url(assets/silk.webp) 50% 50% / 300% auto; border-radius: 4px; padding: 40px 26px 26px; text-align: center; box-shadow: 0 1px 0 #fff inset, 0 18px 34px -22px rgba(90,30,45,.45); outline: 1px solid #ead8cf; outline-offset: -8px; }
-.theme-moti .mo-strand { position: absolute; top: -14px; left: 50%; width: 150px; transform: translateX(-50%); filter: drop-shadow(0 2px 2px rgba(90,40,50,.2)); }
+.theme-moti .t-events { background: linear-gradient(rgba(244,226,224,.35), rgba(244,226,224,.35)); }
+.theme-moti .ev { background: rgba(255,251,246,.72) url(assets/silk-plain.webp) 0 0 / 220px auto repeat; background-blend-mode: screen; border-radius: 4px; padding: 40px 26px 26px; text-align: center;
+  box-shadow: 0 1px 0 #fff inset, 0 -1px 0 rgba(120,80,60,.12) inset, 0 22px 36px -22px rgba(90,30,45,.5), 0 3px 8px -4px rgba(90,30,45,.25);
+  outline: 1px solid #d9bf8f; outline-offset: -9px; }
+.theme-moti .ev::after { content: ""; position: absolute; inset: 12px; border: 1px solid rgba(201,169,110,.45); pointer-events: none; }
+.theme-moti .mo-strand { position: absolute; top: -14px; left: 50%; width: 150px; transform: translateX(-50%); filter: drop-shadow(0 2px 2px rgba(90,40,50,.2)); z-index: 2; }
 .theme-moti .ev-body { display: flex; flex-direction: column; gap: 4px; align-items: center; }
 .theme-moti .t-ev-date { color: #a8875a; }
 .theme-moti .t-ev-name { font-family: "Playfair Display", serif; font-style: italic; font-size: 32px; color: var(--accent); }
 .theme-moti .t-ev-hi { display: block; font-size: 16px; font-style: normal; color: var(--muted); }
-.theme-moti .photo { background: #f1e4de; color: var(--muted); border: 1px solid var(--line); }
-.theme-moti .t-story { background: #f3e7e1; }
-.theme-moti .t-venue { background: #6d1d30; color: #f8eee8; }
+.theme-moti .photo { background: #f1e4de; color: var(--muted); border: 1px solid var(--line); box-shadow: 0 14px 26px -18px rgba(90,30,45,.5); }
+.theme-moti .t-story { padding-bottom: 190px; }
+.theme-moti .t-story::after { left: -14px; bottom: -10px; width: 190px; height: 230px; background-image: url(assets/lotus-bl.webp); background-position: 0 100%; }
+.theme-moti .t-venue { background: linear-gradient(rgba(109,29,48,.9), rgba(88,22,38,.93)), url(assets/silk-plain.webp) 0 0 / 260px auto repeat; color: #f8eee8;
+  box-shadow: inset 0 10px 18px -12px rgba(0,0,0,.5), inset 0 -10px 18px -12px rgba(0,0,0,.5); }
+.theme-moti .t-venue::before { inset: 12px; border: 1px solid rgba(233,201,141,.45); }
 .theme-moti .t-venue .muted { color: #e6cdc8; }
 .theme-moti .t-venue .t-deva-label { color: #e9c98d; }
 .theme-moti .t-venue .btn { background: #f8eee8; color: #6d1d30; }
-.theme-moti .t-footer { background: #efdfd9; }
+.theme-moti .t-rsvp { padding-top: 150px; padding-bottom: 170px; }
+.theme-moti .t-rsvp::before { right: -6px; top: -6px; width: 130px; height: 200px; background-image: url(assets/lotus-tr.webp); background-position: 100% 0; }
+.theme-moti .t-rsvp::after { left: -10px; bottom: -6px; width: 150px; height: 190px; background-image: url(assets/lotus-bl.webp); background-position: 0 100%; }
+.theme-moti .t-footer { background: linear-gradient(rgba(239,223,217,.55), rgba(239,223,217,.55)); }
 .theme-moti .t-footer-hi { color: var(--accent); font-size: 24px; }
-.theme-moti .credit { background: #efdfd9; margin: 0; }
+.theme-moti .credit { background: linear-gradient(rgba(239,223,217,.55), rgba(239,223,217,.55)); margin: 0; }
