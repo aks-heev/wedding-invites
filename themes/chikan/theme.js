@@ -58,7 +58,7 @@
     ${frame()}
     <div class="ck-in">
       ${cfg.invocation && cfg.invocation.line ? `<p class="deva ck-inv">${esc(cfg.invocation.line)}</p>` : ""}
-      <p class="ck-kicker">Together with their families</p>
+      <p class="ck-kicker">With their families</p>
       <h1 class="ck-names"><span>${esc(cfg.couple.bride)}</span><em>and</em><span>${esc(cfg.couple.groom)}</span></h1>
       <p class="ck-date">${esc(cfg.dateLabel)}</p>
     </div>
