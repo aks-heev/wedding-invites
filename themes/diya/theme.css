@@ -29,7 +29,7 @@ html[data-theme="diya"] { --page: #090c26; }
 .dy-opener .countdown div { border: 1px solid rgba(242,169,59,.4); border-radius: 12px; background: rgba(255,255,255,.04); padding: 10px 0 8px; }
 .dy-opener .countdown b { font-family: "Marcellus", serif; font-size: 26px; color: #ffcf6b; }
 .dy-opener .countdown span { font-size: 10px; color: var(--muted); }
-.dy-row { position: absolute; left: 50%; bottom: 58px; width: 520px; margin-left: -260px; will-change: transform; }
+.dy-row { position: absolute; left: 50%; bottom: max(58px, 9%); width: 500px; margin-left: -250px; will-change: transform; }
 .dy-lamps { width: 100%; height: auto; overflow: visible; }
 .dy-flame { animation: dy-flicker 1.6s ease-in-out infinite; }
 .dy-lamp:nth-child(3n) .dy-flame { animation-duration: 1.9s; } .dy-lamp:nth-child(3n+1) .dy-flame { animation-duration: 1.3s; }

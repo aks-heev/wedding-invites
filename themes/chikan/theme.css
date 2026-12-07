@@ -15,11 +15,11 @@ html[data-theme="chikan"] { --page: #dfe9e1; }
 .ck-scallop-t { top: 0; }
 .ck-scallop-b { bottom: 0; transform: scaleY(-1); }
 .ck-col { position: absolute; left: 0; right: 0; top: 34px; bottom: 58px; display: flex; flex-direction: column; align-items: center; justify-content: space-evenly; }
-.ck-wreath { position: relative; flex: none; width: min(380px, 94vw); aspect-ratio: 316 / 400; will-change: transform; }
+.ck-wreath { position: relative; flex: none; width: min(420px, 96vw); aspect-ratio: 316 / 400; will-change: transform; }
 .ck-frame { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
 .ck-in { position: absolute; left: 17%; right: 17%; top: 18%; bottom: 18%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 4px; }
 .ck-inv { font-size: 15px; color: var(--accent); }
-.ck-kicker { font-size: 11px; font-weight: 700; letter-spacing: .24em; text-transform: uppercase; color: #8a7a62; }
+.ck-kicker { font-size: 10px; font-weight: 700; letter-spacing: .2em; max-width: 15em; text-transform: uppercase; color: #8a7a62; }
 .ck-names { font-family: "Alex Brush", cursive; font-size: clamp(50px, 16vw, 66px); line-height: .95; color: var(--ink); display: flex; flex-direction: column; align-items: center; }
 .ck-names em { font-family: "Gilda Display", serif; font-style: normal; font-size: 15px; letter-spacing: .3em; text-transform: uppercase; color: var(--accent); margin: 4px 0; }
 .ck-date { margin-top: 8px; font-family: "Gilda Display", serif; font-size: 17px; }
