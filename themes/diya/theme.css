@@ -40,8 +40,8 @@ html[data-theme="diya"] { --page: #090c26; }
    lamp-light bokeh behind the functions, and the row of diyas under the RSVP. */
 .theme-diya .sec > * { position: relative; z-index: 1; }
 .theme-diya .sec::before, .theme-diya .sec::after { content: ""; position: absolute; pointer-events: none; z-index: 0; }
-.theme-diya .t-blessings { background: linear-gradient(rgba(14,18,54,.55), rgba(14,18,54,.78) 60%, #121637), url(assets/diyas.webp) 50% 30% / cover no-repeat; }
-.theme-diya .t-events { background: linear-gradient(#121637, rgba(18,22,55,.82) 18%, rgba(18,22,55,.9) 70%, #121637), url(assets/bokeh.webp) 50% 0 / 260% 600px repeat-y; }
+.theme-diya .t-blessings { background: linear-gradient(rgba(14,18,54,.78), rgba(14,18,54,.9) 55%, #121637), url(assets/diyas.webp) 50% 40% / auto 100% no-repeat, #121637; }
+.theme-diya .t-events { background: linear-gradient(#121637, rgba(18,22,55,.55) 12%, rgba(18,22,55,.6) 88%, #121637), url(assets/bokeh.webp) 50% 0 / 100% auto repeat-y, #121637; }
 .theme-diya .t-names-inline { font-family: "Tangerine", cursive; font-weight: 700; font-size: 64px; line-height: 1; color: #ffcf6b; text-shadow: 0 0 22px rgba(255,170,60,.35); }
 .theme-diya .t-amp { font-family: "Marcellus", serif; font-size: .4em; }
 .theme-diya .t-deva-label { color: var(--accent); font-size: 20px; }
