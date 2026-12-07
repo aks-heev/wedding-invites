@@ -20,13 +20,13 @@ html[data-theme="moti"] { --page: #3b1420; }
 .mo-names em { font-family: "Playfair Display", serif; font-style: italic; font-size: 22px; color: #9a7a4e; margin: 2px 0; }
 .mo-date { margin-top: 6px; font-family: "Playfair Display", serif; font-style: italic; font-size: 18px; color: #3b1a22; }
 .mo-city { font-size: 11px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: #7a5f62; }
-.mo-foot { position: absolute; left: 0; right: 0; bottom: 56px; display: flex; justify-content: center; padding: 0 18px; will-change: transform; }
-.mo-opener .countdown { max-width: 320px; gap: 8px; padding: 10px; border-radius: 18px; background: rgba(255,250,246,.72); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); box-shadow: 0 10px 30px -12px rgba(70,25,35,.45), inset 0 0 0 1px rgba(201,169,110,.5); }
+.mo-foot { position: absolute; left: 0; right: 0; bottom: 60px; display: flex; justify-content: center; padding: 0 18px; will-change: transform; }
+.mo-opener .countdown { max-width: 320px; gap: 8px; padding: 10px; border-radius: 18px; background: rgba(255,250,246,.88); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); box-shadow: 0 10px 30px -12px rgba(70,25,35,.45), inset 0 0 0 1px rgba(201,169,110,.5); }
 .mo-opener .countdown div { padding: 4px 0 2px; }
 .mo-opener .countdown b { font-family: "Playfair Display", serif; font-size: 26px; color: var(--accent); }
 .mo-opener .countdown span { font-size: 10px; color: #7a5f62; }
-.mo-hint { position: absolute; left: 0; right: 0; bottom: 22px; text-align: center; font-size: 11px; font-weight: 700; letter-spacing: .28em; text-transform: uppercase; color: #fff8f2; text-shadow: 0 1px 6px rgba(60,20,30,.6); }
-@media (max-height: 760px) { .mo-names { font-size: 44px; } .mo-foot { bottom: 46px; } }
+.mo-hint { position: absolute; left: 0; right: 0; bottom: 18px; text-align: center; font-size: 11px; font-weight: 700; letter-spacing: .28em; text-transform: uppercase; color: #fff8f2; text-shadow: 0 1px 6px rgba(60,20,30,.6); }
+@media (max-height: 760px) { .mo-names { font-size: 44px; } .mo-foot { bottom: 50px; } }
 
 /* Shared sections */
 .theme-moti .t-names-inline { font-size: 52px; line-height: 1.1; color: var(--accent); }
