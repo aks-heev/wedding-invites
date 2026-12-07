@@ -79,3 +79,9 @@ The Met Open Access, CC0.
 | themes/jharokha/assets/glass.webp | Glass | [9921](https://www.metmuseum.org/art/collection/search/9921) |
 | themes/jharokha/assets/temple.webp | Photograph of the Harmandir Sahib, Amritsar | [287671](https://www.metmuseum.org/art/collection/search/287671) |
 | themes/jharokha/assets/navy.webp, flowers.webp | Generated or derived in code for this project. | — |
+
+## Moti, Chikan, Diya and Charbagh designs
+
+No image files and no third-party artwork. Every motif (pearls, chikankari stitching, diyas, the garden plan) is drawn as SVG and CSS in `themes/<name>/theme.js` and `theme.css`, written for this project. `landing/<name>.webp` and `og/<name>.jpg` are screenshots of those pages (`_tools/og-new.html` renders the link-preview cards). The moods take loose inspiration from categories other invite sites offer (pearl, lace, candlelight, garden); no layout, artwork, wording, animation or code was copied from any of them.
+
+Fonts are Google Fonts (SIL Open Font License): Playfair Display, Pinyon Script, Mulish, Gilda Display, Alex Brush, Karla, Marcellus, Tangerine, Nunito Sans, Cormorant Garamond, Italianno, Figtree, Tiro Devanagari Hindi.
