@@ -39,6 +39,7 @@
       return `
 <section class="opener mo-opener" aria-label="Invitation cover">
   <div class="mo-sheen" aria-hidden="true"></div>
+  <div class="mo-col">
   <div class="mo-stage">
     ${mala()}
     <div class="mo-pearl" aria-hidden="true"><span>${esc(initial(b))}</span><i></i><span>${esc(initial(g))}</span></div>
@@ -49,6 +50,7 @@
     <p class="mo-date">${esc(cfg.dateLabel)}</p>
     <p class="mo-city">${esc(cfg.city)}</p>
     ${countdownHTML()}
+  </div>
   </div>
   <p class="mo-hint">Scroll to thread the pearls</p>
 </section>`;

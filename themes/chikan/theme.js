@@ -53,6 +53,7 @@
       return `
 <section class="opener ck-opener" aria-label="Invitation cover">
   <div class="ck-scallop ck-scallop-t" aria-hidden="true"></div>
+  <div class="ck-col">
   <div class="ck-wreath">
     ${frame()}
     <div class="ck-in">
@@ -65,6 +66,7 @@
   <div class="ck-foot">
     <p class="ck-city">${esc(cfg.city)}</p>
     ${countdownHTML()}
+  </div>
   </div>
   <p class="ck-hint">Scroll gently</p>
   <div class="ck-scallop ck-scallop-b" aria-hidden="true"></div>

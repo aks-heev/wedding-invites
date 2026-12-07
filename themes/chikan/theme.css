@@ -14,7 +14,8 @@ html[data-theme="chikan"] { --page: #dfe9e1; }
   background: radial-gradient(circle at 13px 0, #cfe3d6 12px, transparent 12.5px) 0 0 / 26px 26px repeat-x; }
 .ck-scallop-t { top: 0; }
 .ck-scallop-b { bottom: 0; transform: scaleY(-1); }
-.ck-wreath { position: absolute; left: 0; right: 0; top: 44px; margin: 0 auto; width: min(380px, 94vw); aspect-ratio: 316 / 400; will-change: transform; }
+.ck-col { position: absolute; left: 0; right: 0; top: 34px; bottom: 58px; display: flex; flex-direction: column; align-items: center; justify-content: space-evenly; }
+.ck-wreath { position: relative; flex: none; width: min(380px, 94vw); aspect-ratio: 316 / 400; will-change: transform; }
 .ck-frame { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
 .ck-in { position: absolute; left: 17%; right: 17%; top: 18%; bottom: 18%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 4px; }
 .ck-inv { font-size: 15px; color: var(--accent); }
@@ -22,14 +23,14 @@ html[data-theme="chikan"] { --page: #dfe9e1; }
 .ck-names { font-family: "Alex Brush", cursive; font-size: clamp(50px, 16vw, 66px); line-height: .95; color: var(--ink); display: flex; flex-direction: column; align-items: center; }
 .ck-names em { font-family: "Gilda Display", serif; font-style: normal; font-size: 15px; letter-spacing: .3em; text-transform: uppercase; color: var(--accent); margin: 4px 0; }
 .ck-date { margin-top: 8px; font-family: "Gilda Display", serif; font-size: 17px; }
-.ck-foot { position: absolute; left: 0; right: 0; bottom: 72px; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 0 24px; text-align: center; will-change: transform; }
+.ck-foot { position: relative; width: 100%; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 0 24px; text-align: center; will-change: transform; }
 .ck-city { font-size: 14px; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
 .ck-opener .countdown { max-width: 300px; gap: 8px; }
 .ck-opener .countdown div { border: 1.4px dashed #9fb8a8; border-radius: 10px; background: rgba(255,255,255,.7); padding: 10px 0 8px; }
 .ck-opener .countdown b { font-family: "Gilda Display", serif; font-size: 26px; color: var(--accent); }
 .ck-opener .countdown span { font-size: 10px; }
 .ck-hint { position: absolute; left: 0; right: 0; bottom: 36px; text-align: center; font-size: 11px; font-weight: 700; letter-spacing: .28em; text-transform: uppercase; color: #8a7a62; }
-@media (max-height: 760px) { .ck-wreath { width: min(310px, 80vw); top: 32px; } .ck-names { font-size: 50px; } }
+@media (max-height: 760px) { .ck-wreath { width: min(300px, 78vw); } .ck-names { font-size: 50px; } }
 
 .theme-chikan .t-names-inline { font-size: 54px; line-height: 1.1; color: var(--accent); }
 .theme-chikan .t-amp { font-family: "Gilda Display", serif; font-size: .4em; letter-spacing: .2em; }

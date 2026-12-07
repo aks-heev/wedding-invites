@@ -52,12 +52,14 @@
     opener({ cfg, esc, countdownHTML }) {
       return `
 <section class="opener cb-opener" aria-label="Invitation cover">
+  <div class="cb-col">
   <div class="cb-stage">${garden(cfg.couple.bride, cfg.couple.groom, esc)}</div>
   <div class="cb-text">
     <p class="cb-kicker">Together with their families</p>
     <h1 class="cb-names"><span>${esc(cfg.couple.bride)}</span><em>&amp;</em><span>${esc(cfg.couple.groom)}</span></h1>
     <p class="cb-date">${esc(cfg.dateLabel)} · ${esc(cfg.city)}</p>
     ${countdownHTML()}
+  </div>
   </div>
   <p class="cb-hint">Scroll into the garden</p>
 </section>`;
