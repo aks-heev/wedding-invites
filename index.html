@@ -247,7 +247,7 @@ footer .credit { flex-basis: 100%; }
         <p class="kicker">The designs</p>
         <h2 class="h2" id="designs-h">Open one on your phone and scroll it like a guest.</h2>
       </div>
-      <p>Most artwork comes from public-domain works in The Metropolitan Museum of Art's collection; Kolam, Mitti, Noor and Bambai are drawn by us.</p>
+      <p>Most artwork comes from public-domain works in The Metropolitan Museum of Art's collection; Kolam, Mitti, Noor, Bambai, Moti, Chikan, Diya and Charbagh are drawn by us.</p>
     </div>
     <div class="designs">
       <a class="design" href="/darbar"><img src="/landing/darbar.webp" alt="Darbar sample invite: carved palace doors" loading="lazy"><span><b>Darbar</b><small>Carved Mughal doors swing open onto a royal court painting.</small><em>Open the sample →</em></span></a>
@@ -260,6 +260,10 @@ footer .credit { flex-basis: 100%; }
       <a class="design" href="/mitti"><img src="/landing/mitti.webp" alt="Mitti sample invite: terracotta sun over sage hills" loading="lazy"><span><b>Mitti</b><small>Sage and terracotta; a sun rises behind your names.</small><em>Open the sample →</em></span></a>
       <a class="design" href="/noor"><img src="/landing/noor.webp" alt="Noor sample invite: gold foil monogram" loading="lazy"><span><b>Noor</b><small>Your initials in gold foil, under frosted vellum.</small><em>Open the sample →</em></span></a>
       <a class="design" href="/bambai"><img src="/landing/bambai.webp" alt="Bambai sample invite: Art Deco marquee arch" loading="lazy"><span><b>Bambai</b><small>Art Deco brass and emerald; the marquee lights up.</small><em>Open the sample →</em></span></a>
+      <a class="design" href="/moti"><img src="/landing/moti.webp" alt="Moti sample invite: a pearl with the couple's initials" loading="lazy"><span><b>Moti</b><small>A pearl holds your initials; a pearl mala threads itself round it.</small><em>Open the sample →</em></span></a>
+      <a class="design" href="/chikan"><img src="/landing/chikan.webp" alt="Chikan sample invite: chikankari wreath on muslin" loading="lazy"><span><b>Chikan</b><small>Lucknowi chikankari florals stitch themselves round your names.</small><em>Open the sample →</em></span></a>
+      <a class="design" href="/diya"><img src="/landing/diya.webp" alt="Diya sample invite: rows of clay lamps under a night sky" loading="lazy"><span><b>Diya</b><small>Indigo night; the diyas light one by one as you scroll.</small><em>Open the sample →</em></span></a>
+      <a class="design" href="/charbagh"><img src="/landing/charbagh.webp" alt="Charbagh sample invite: a Mughal garden from above" loading="lazy"><span><b>Charbagh</b><small>A Mughal garden from above; the channels fill and cypresses rise.</small><em>Open the sample →</em></span></a>
     </div>
   </div>
 </section>
@@ -347,6 +351,10 @@ footer .credit { flex-basis: 100%; }
       <button type="button" data-d="mitti">Mitti</button>
       <button type="button" data-d="noor">Noor</button>
       <button type="button" data-d="bambai">Bambai</button>
+      <button type="button" data-d="moti">Moti</button>
+      <button type="button" data-d="chikan">Chikan</button>
+      <button type="button" data-d="diya">Diya</button>
+      <button type="button" data-d="charbagh">Charbagh</button>
     </div>
     <a class="btn" id="pv-use" href="/start?design=darbar">Use this design</a>
     <a class="pv-full" id="pv-full" href="/darbar">Open full screen ↗</a>
@@ -357,7 +365,7 @@ footer .credit { flex-basis: 100%; }
 <script>
 (function () {
   var dlg = document.getElementById("pv"), frame = document.getElementById("pv-frame");
-  var names = { darbar: "Darbar", phool: "Phool", utsav: "Utsav", boho: "Boho", punjabi: "Phulkari", jharokha: "Jharokha", kolam: "Kolam", mitti: "Mitti", noor: "Noor", bambai: "Bambai" };
+  var names = { darbar: "Darbar", phool: "Phool", utsav: "Utsav", boho: "Boho", punjabi: "Phulkari", jharokha: "Jharokha", kolam: "Kolam", mitti: "Mitti", noor: "Noor", bambai: "Bambai", moti: "Moti", chikan: "Chikan", diya: "Diya", charbagh: "Charbagh" };
   var wide = window.matchMedia("(min-width: 700px)");
   function fit() { var s = Math.min(1, (window.innerHeight - 48) / 868); dlg.style.setProperty("--s", s.toFixed(3)); }
   function show(d) {
@@ -368,7 +376,7 @@ footer .credit { flex-basis: 100%; }
     document.getElementById("pv-use").href = "/start?design=" + d;
     dlg.querySelectorAll("[data-d]").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.d === d); });
   }
-  document.querySelectorAll("a[href='/darbar'], a[href='/phool'], a[href='/utsav'], a[href='/boho'], a[href='/punjabi'], a[href='/jharokha'], a[href='/kolam'], a[href='/mitti'], a[href='/noor'], a[href='/bambai']").forEach(function (a) {
+  document.querySelectorAll("a[href='/darbar'], a[href='/phool'], a[href='/utsav'], a[href='/boho'], a[href='/punjabi'], a[href='/jharokha'], a[href='/kolam'], a[href='/mitti'], a[href='/noor'], a[href='/bambai'], a[href='/moti'], a[href='/chikan'], a[href='/diya'], a[href='/charbagh']").forEach(function (a) {
     if (a.id === "pv-full") return;
     a.addEventListener("click", function (e) {
       if (!wide.matches || typeof dlg.showModal !== "function") return;

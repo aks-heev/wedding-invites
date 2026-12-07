@@ -67,12 +67,12 @@
 
     motion(gsap, ST, ctx) {
       gsap.set(".cb-water path", { strokeDasharray: 1, strokeDashoffset: 1 });
-      gsap.set(".cb-tree", { scale: 0, transformOrigin: "50% 50%", transformBox: "fill-box" });
-      gsap.set(".cb-rose", { scale: 0, transformOrigin: "50% 50%", transformBox: "fill-box" });
-      gsap.set(".cb-pool", { scale: 0.2, transformOrigin: "50% 50%", transformBox: "fill-box" });
+      gsap.set(".cb-tree", { scale: 0, transformOrigin: "50% 50%" });
+      gsap.set(".cb-rose", { scale: 0, transformOrigin: "50% 50%" });
+      gsap.set(".cb-pool", { scale: 0.2, transformOrigin: "50% 50%" });
       const tl = gsap.timeline({ scrollTrigger: { trigger: ".cb-opener", start: "top top", end: "+=110%", scrub: 0.3, pin: true, anticipatePin: 1 } });
       tl.to(".cb-hint", { opacity: 0, duration: 0.1 }, 0)
-        .fromTo(".cb-stage", { rotationX: 52, scale: 0.86, y: 30 }, { rotationX: 0, scale: 1, y: 0, duration: 0.55, ease: "power2.out" }, 0)
+        .fromTo(".cb-stage", { rotationX: 36, scale: 0.9, y: 20 }, { rotationX: 0, scale: 1, y: 0, duration: 0.55, ease: "power2.out" }, 0)
         .to(".cb-pool", { scale: 1, duration: 0.2, ease: "back.out(2)" }, 0.2)
         .to(".cb-water path", { strokeDashoffset: 0, duration: 0.4, ease: "power1.out" }, 0.32)
         .to(".cb-tree", { scale: 1, duration: 0.14, ease: "back.out(3)", stagger: { each: 0.008, from: "center" } }, 0.45)

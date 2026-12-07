@@ -66,8 +66,8 @@
         return rank(a) - rank(b);
       });
       const flames = order.map((l) => l.querySelector(".dy-flame")), glows = order.map((l) => l.querySelector(".dy-glow"));
-      gsap.set(flames, { scale: 0, transformOrigin: "50% 100%", transformBox: "fill-box" });
-      gsap.set(glows, { opacity: 0, scale: 0.4, transformOrigin: "50% 50%", transformBox: "fill-box" });
+      gsap.set(flames, { scale: 0, transformOrigin: "50% 100%" });
+      gsap.set(glows, { opacity: 0, scale: 0.4, transformOrigin: "50% 50%" });
       // The first lamp is lit on arrival, so the cover never opens dark.
       gsap.set([flames[0]], { scale: 1 }); gsap.set([glows[0]], { opacity: 1, scale: 1 });
       const tl = gsap.timeline({ scrollTrigger: { trigger: ".dy-opener", start: "top top", end: "+=110%", scrub: 0.3, pin: true, anticipatePin: 1 } });

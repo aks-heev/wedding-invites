@@ -76,7 +76,7 @@
     motion(gsap, ST, ctx) {
       const lines = gsap.utils.toArray(".ck-reveal path");
       lines.forEach((p) => { const L = p.getTotalLength(); gsap.set(p, { strokeDasharray: L + 1, strokeDashoffset: L + 1 }); });
-      gsap.set(".ck-knots circle", { scale: 0, transformOrigin: "50% 50%", transformBox: "fill-box" });
+      gsap.set(".ck-knots circle", { scale: 0, transformOrigin: "50% 50%" });
       // The stitching plays on open, vine first, then leaves and flowers, then the knots.
       const intro = gsap.timeline({ delay: 0.3 });
       intro.to(lines.slice(0, 2), { strokeDashoffset: 0, duration: 2.2, ease: "power1.inOut" }, 0)

@@ -58,13 +58,13 @@
 
     motion(gsap, ST, ctx) {
       const beads = gsap.utils.toArray(".mo-bead");
-      gsap.set(beads, { scale: 0, transformOrigin: "50% 50%" });
+      gsap.set(beads, { scale: 0.35, opacity: 0.5, transformOrigin: "50% 50%" });
       gsap.set(".mo-drop-g", { y: -24, opacity: 0 });
       gsap.set(".mo-thread", { strokeDasharray: 1, strokeDashoffset: 1 });
       const tl = gsap.timeline({ scrollTrigger: { trigger: ".mo-opener", start: "top top", end: "+=110%", scrub: 0.3, pin: true, anticipatePin: 1 } });
       tl.to(".mo-hint", { opacity: 0, duration: 0.1 }, 0)
         .to(".mo-thread", { strokeDashoffset: 0, duration: 0.7, ease: "none" }, 0)
-        .to(beads, { scale: 1, duration: 0.18, ease: "back.out(2.5)", stagger: { each: 0.7 / beads.length, from: "end" } }, 0.04)
+        .to(beads, { scale: 1, opacity: 1, duration: 0.18, ease: "back.out(2.5)", stagger: { each: 0.7 / beads.length, from: "end" } }, 0.04)
         .to(".mo-drop-g", { y: 0, opacity: 1, duration: 0.25, ease: "bounce.out" }, 0.72)
         .fromTo(".mo-pearl", { scale: 0.86 }, { scale: 1, duration: 1 }, 0)
         .to(".mo-sheen", { rotation: 120, duration: 1, ease: "none" }, 0)

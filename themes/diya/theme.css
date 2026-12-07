@@ -15,7 +15,7 @@ html[data-theme="diya"] { --page: #090c26; }
     radial-gradient(1px 1px at 18% 52%, #ffe9b8 50%, transparent 51%), radial-gradient(1px 1px at 86% 55%, #fff 50%, transparent 51%); }
 @keyframes dy-twinkle { to { opacity: .45; } }
 .dy-warm { position: absolute; inset: 0; opacity: 0; background: radial-gradient(ellipse 90% 45% at 50% 100%, rgba(255,150,50,.42), rgba(255,120,40,.12) 55%, transparent 80%); will-change: opacity; }
-.dy-head { position: absolute; left: 0; right: 0; top: 11%; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px; padding: 0 24px; will-change: transform; }
+.dy-head { position: absolute; left: 0; right: 0; top: 10%; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px; padding: 0 24px; will-change: transform; }
 .dy-sv { font-size: 20px; color: var(--accent); }
 .dy-names { font-family: "Tangerine", cursive; font-weight: 700; font-size: 76px; line-height: .9; color: #fff1d0; display: flex; flex-direction: column; align-items: center; text-shadow: 0 0 24px rgba(255,170,60,.35); }
 .dy-names em { font-family: "Marcellus", serif; font-style: normal; font-size: 22px; color: var(--accent); margin: 2px 0; }
@@ -29,13 +29,13 @@ html[data-theme="diya"] { --page: #090c26; }
 .dy-opener .countdown div { border: 1px solid rgba(242,169,59,.4); border-radius: 12px; background: rgba(255,255,255,.04); padding: 10px 0 8px; }
 .dy-opener .countdown b { font-family: "Marcellus", serif; font-size: 26px; color: #ffcf6b; }
 .dy-opener .countdown span { font-size: 10px; color: var(--muted); }
-.dy-row { position: absolute; left: 50%; bottom: 52px; width: 440px; margin-left: -220px; will-change: transform; }
+.dy-row { position: absolute; left: 50%; bottom: 58px; width: 520px; margin-left: -260px; will-change: transform; }
 .dy-lamps { width: 100%; height: auto; overflow: visible; }
 .dy-flame { animation: dy-flicker 1.6s ease-in-out infinite; }
 .dy-lamp:nth-child(3n) .dy-flame { animation-duration: 1.9s; } .dy-lamp:nth-child(3n+1) .dy-flame { animation-duration: 1.3s; }
 @keyframes dy-flicker { 0%, 100% { opacity: 1; } 40% { opacity: .82; } 70% { opacity: .95; } }
 .dy-hint { position: absolute; left: 0; right: 0; bottom: 20px; text-align: center; font-size: 11px; font-weight: 700; letter-spacing: .28em; text-transform: uppercase; color: #e8b15a; }
-@media (max-height: 740px) { .dy-head { top: 6%; } .dy-names { font-size: 64px; } .dy-row { width: 380px; margin-left: -190px; bottom: 44px; } }
+@media (max-height: 740px) { .dy-head { top: 6%; } .dy-names { font-size: 64px; } .dy-row { width: 440px; margin-left: -220px; bottom: 44px; } }
 
 .theme-diya .t-names-inline { font-family: "Tangerine", cursive; font-weight: 700; font-size: 64px; line-height: 1; color: #ffcf6b; }
 .theme-diya .t-amp { font-family: "Marcellus", serif; font-size: .4em; }
