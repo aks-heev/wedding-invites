@@ -20,24 +20,18 @@ html, body { background: #222; margin: 0; }
 .s { font-size: 26px; margin: 0; }
 /* Moti */
 #moti { background: radial-gradient(ellipse 70% 90% at 25% 40%, #fffaf6, #f1e2dc 70%, #e6d0cb); }
-#moti .opener { background: transparent; } #moti .mo-text { display: none; }
-#moti .mo-stage { width: 440px; top: 40px; }
-#moti .mo-pearl i, #moti .mo-pearl span + i + span, #moti .mo-sheen { display: none; }
-#moti .mo-pearl span { font-family: "Playfair Display", serif; font-style: italic; font-size: 110px; color: #a8875a; }
+
+#moti .mo-foot, #moti .mo-kicker, #moti .mo-inv, #moti .mo-city { display: none; } #moti .mo-ring { width: 300px; } #moti .mo-names { font-size: 56px; }
 #moti .k { color: #a8875a; font-family: Mulish, sans-serif; } #moti .t { font-family: "Pinyon Script", cursive; color: #3b1a22; }
 #moti .s { font-family: "Playfair Display", serif; font-style: italic; color: #7d2236; }
 /* Chikan */
 #chikan { background: radial-gradient(ellipse 70% 90% at 25% 45%, #fff, #f2f5ee 70%, #e3ece5); }
-#chikan .opener { background: transparent; } #chikan .ck-foot, #chikan .ck-scallop, #chikan .ck-kicker, #chikan .ck-names em, #chikan .ck-inv { display: none; }
-#chikan .ck-wreath { top: 40px; width: 430px; } #chikan .ck-names { font-size: 64px; } #chikan .ck-date { font-size: 18px; }
-#chikan::before, #chikan::after { content: ""; position: absolute; left: 0; right: 0; height: 26px; background: radial-gradient(circle at 13px 0, #cfe3d6 12px, transparent 12.5px) 0 0 / 26px 26px repeat-x; z-index: 3; }
-#chikan::before { top: 0; } #chikan::after { bottom: 0; transform: scaleY(-1); }
+#chikan .ck-kicker, #chikan .ck-names em, #chikan .ck-inv { display: none; }
+#chikan .ck-in .countdown, #chikan .ck-city { display: none !important; } #chikan .ck-names { font-size: 60px; }
 #chikan .k { color: #8a7a62; font-family: Karla, sans-serif; } #chikan .t { font-family: "Alex Brush", cursive; color: #33413a; } #chikan .s { font-family: "Gilda Display", serif; color: #4f7a63; }
 /* Diya */
 #diya { background: radial-gradient(ellipse 45% 40% at 22% 100%, rgba(255,150,50,.4), transparent 75%), linear-gradient(#0a0d2a, #141a48 60%, #241d4a); }
-#diya .opener { background: transparent; } #diya .dy-head, #diya .dy-warm { display: none; }
-#diya .dy-row { width: 480px; margin-left: -240px; bottom: 120px; }
-#diya .art { overflow: visible; }
+#diya .opener { background: transparent; } #diya .dy-head, #diya .dy-warm, #diya .dy-scene::after { display: none; } #diya .dy-scene { height: 100%; } #diya .dy-photo { filter: brightness(1.05); background-position: 58% 100%; }
 #diya .dy-stars { position: absolute; inset: 0; }
 #diya .k { color: #f2a93b; font-family: "Tiro Devanagari Hindi", serif; letter-spacing: .04em; font-size: 34px; font-weight: 400; } #diya .t { font-family: Tangerine, cursive; font-weight: 700; color: #fff1d0; font-size: 104px; text-shadow: 0 0 30px rgba(255,170,60,.35); }
 #diya .s { font-family: "Nunito Sans", sans-serif; font-weight: 700; letter-spacing: .22em; font-size: 18px; text-transform: uppercase; color: #e8b15a; }
@@ -56,7 +50,7 @@ html, body { background: #222; margin: 0; }
 const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const ctx = (couple, dateLabel) => ({ esc, cfg: { couple, dateLabel, city: "", invocation: { line: "" } }, countdownHTML: () => "" });
 const cards = [
-  ["moti", ctx({ bride: "&", groom: "" }, ""), ["You are invited", "to our wedding", "Open the invitation"]],
+  ["moti", ctx({ bride: "You are", groom: "invited" }, "to our wedding"), ["Wedding invitation", "Join us", "Open the invitation"]],
   ["chikan", ctx({ bride: "You are", groom: "invited" }, "to our wedding"), ["Wedding invitation", "Join us", "Open the invitation"]],
   ["diya", ctx({ bride: "", groom: "" }, ""), ["शुभ विवाह", "You are invited", "Open the invitation"]],
   ["charbagh", ctx({ bride: "", groom: "" }, ""), ["You are invited", "to our wedding", "Open the invitation"]],

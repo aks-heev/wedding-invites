@@ -7,39 +7,32 @@ html[data-theme="moti"] { --page: #3b1420; }
 .theme-moti .label { color: #a8875a; }
 .theme-moti .h2 { font-style: italic; }
 
-/* Cover: a soft pearl-lustre ground that turns as you scroll. */
-.mo-opener { background: radial-gradient(ellipse 80% 60% at 50% 30%, #fffaf6 0%, #f4e6e0 55%, #e8d2cd 100%); color: var(--ink); }
-.mo-sheen { position: absolute; left: 50%; top: 32%; width: 900px; height: 900px; margin: -450px 0 0 -450px; border-radius: 50%; opacity: .55; pointer-events: none; will-change: transform;
-  background: conic-gradient(from 0deg, rgba(255,214,222,.0), rgba(255,214,222,.55), rgba(214,232,246,.45), rgba(240,232,206,.5), rgba(226,214,246,.45), rgba(255,214,222,.0)); filter: blur(40px); }
-.mo-col { position: absolute; left: 0; right: 0; top: 24px; bottom: 54px; display: flex; flex-direction: column; align-items: center; justify-content: space-evenly; }
-.mo-stage { position: relative; flex: none; width: min(360px, 90vw); aspect-ratio: 320 / 360; }
-.mo-mala { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 2px 2px rgba(90,40,50,.18)); }
-.mo-pearl { position: absolute; left: 19%; top: 16.89%; width: 62%; aspect-ratio: 1; border-radius: 50%; display: flex; align-items: center; justify-content: center; gap: 4px; will-change: transform;
-  background: radial-gradient(circle at 34% 28%, #fff 0 10%, rgba(255,255,255,0) 30%), radial-gradient(circle at 50% 50%, #fbf4f1 0%, #efdfda 58%, #d7bdb8 86%, #bd9e9b 100%);
-  box-shadow: inset -14px -18px 30px rgba(150,100,105,.28), inset 10px 10px 24px rgba(255,255,255,.8), 0 18px 34px -10px rgba(90,30,45,.45); }
-.mo-pearl::after { content: ""; position: absolute; inset: 0; border-radius: 50%; mix-blend-mode: soft-light; opacity: .7;
-  background: conic-gradient(from 210deg, #ffd7e0, #d9ecf7, #f4efd2, #e3d8f7, #ffd7e0); animation: mo-turn 18s linear infinite; }
-@keyframes mo-turn { to { transform: rotate(360deg); } }
-.mo-pearl span { position: relative; z-index: 1; font-family: "Pinyon Script", cursive; font-size: clamp(48px, 15vw, 66px); line-height: 1; color: var(--accent); }
-.mo-pearl i { position: relative; z-index: 1; width: 1px; height: 46px; background: #b99360; transform: rotate(18deg); }
-.mo-text { position: relative; width: 100%; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 2px; padding: 0 24px; will-change: transform; }
-.mo-inv { font-size: 16px; color: var(--accent); }
-.mo-names { font-family: "Pinyon Script", cursive; font-size: 54px; line-height: 1.05; color: var(--ink); display: flex; align-items: baseline; justify-content: center; flex-wrap: wrap; column-gap: 12px; }
-.mo-names em { font-family: "Playfair Display", serif; font-style: italic; font-size: 26px; color: #a8875a; }
-.mo-date { margin-top: 6px; font-family: "Playfair Display", serif; font-style: italic; font-size: 20px; }
-.mo-city { font-size: 14px; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
-.mo-opener .countdown { max-width: 290px; margin-top: 10px; gap: 8px; }
-.mo-opener .countdown div { border: 1px solid #e0c9c1; border-radius: 999px 999px 14px 14px; background: rgba(255,250,246,.6); padding: 10px 0 8px; }
+/* Cover: the embroidered silk photo, cropped on its beaded circle, with the names set inside the circle. */
+.mo-opener { background: #efe4dc; color: var(--ink); perspective: 1000px; }
+.mo-bg { position: absolute; inset: -4%; background-size: cover; background-position: 53% 51%; transform-origin: 50% 60%; will-change: transform; }
+.mo-bg::after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse 40% 26% at 52% 51%, rgba(250,244,236,.55), rgba(250,244,236,0) 100%), linear-gradient(to bottom, rgba(60,20,30,0) 70%, rgba(60,20,30,.28)); }
+.mo-light { position: absolute; inset: 0; pointer-events: none; mix-blend-mode: soft-light; will-change: transform;
+  background: linear-gradient(105deg, transparent 30%, rgba(255,255,255,.75) 48%, rgba(255,226,236,.5) 52%, transparent 70%); }
+.mo-ring { position: absolute; left: 50%; top: 51%; width: 66%; max-width: 300px; transform: translate(-50%, -50%); display: flex; flex-direction: column; align-items: center; text-align: center; gap: 2px; will-change: transform; }
+.mo-inv { font-size: 14px; color: var(--accent); }
+.mo-kicker { font-size: 10px; font-weight: 700; letter-spacing: .24em; text-transform: uppercase; color: #9a7a4e; margin-top: 4px; }
+.mo-names { font-family: "Pinyon Script", cursive; font-size: clamp(44px, 13vw, 58px); line-height: 1; color: #4a1c27; display: flex; flex-direction: column; align-items: center; text-shadow: 0 1px 0 rgba(255,255,255,.7); }
+.mo-names em { font-family: "Playfair Display", serif; font-style: italic; font-size: 22px; color: #9a7a4e; margin: 2px 0; }
+.mo-date { margin-top: 6px; font-family: "Playfair Display", serif; font-style: italic; font-size: 18px; color: #3b1a22; }
+.mo-city { font-size: 11px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: #7a5f62; }
+.mo-foot { position: absolute; left: 0; right: 0; bottom: 56px; display: flex; justify-content: center; padding: 0 18px; will-change: transform; }
+.mo-opener .countdown { max-width: 320px; gap: 8px; padding: 10px; border-radius: 18px; background: rgba(255,250,246,.72); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); box-shadow: 0 10px 30px -12px rgba(70,25,35,.45), inset 0 0 0 1px rgba(201,169,110,.5); }
+.mo-opener .countdown div { padding: 4px 0 2px; }
 .mo-opener .countdown b { font-family: "Playfair Display", serif; font-size: 26px; color: var(--accent); }
-.mo-opener .countdown span { font-size: 10px; }
-.mo-hint { position: absolute; left: 0; right: 0; bottom: 22px; text-align: center; font-size: 11px; font-weight: 700; letter-spacing: .28em; text-transform: uppercase; color: #a8875a; }
-@media (max-height: 760px) { .mo-stage { width: min(280px, 76vw); } .mo-names { font-size: 46px; } }
+.mo-opener .countdown span { font-size: 10px; color: #7a5f62; }
+.mo-hint { position: absolute; left: 0; right: 0; bottom: 22px; text-align: center; font-size: 11px; font-weight: 700; letter-spacing: .28em; text-transform: uppercase; color: #fff8f2; text-shadow: 0 1px 6px rgba(60,20,30,.6); }
+@media (max-height: 760px) { .mo-names { font-size: 44px; } .mo-foot { bottom: 46px; } }
 
 /* Shared sections */
 .theme-moti .t-names-inline { font-size: 52px; line-height: 1.1; color: var(--accent); }
 .theme-moti .t-amp { font-family: "Playfair Display", serif; font-style: italic; font-size: .5em; color: #a8875a; }
 .theme-moti .t-deva-label { color: #a8875a; font-size: 18px; }
-.theme-moti .ev { border-radius: 4px; padding: 40px 26px 26px; text-align: center; box-shadow: 0 1px 0 #fff inset, 0 18px 34px -22px rgba(90,30,45,.45); outline: 1px solid #ead8cf; outline-offset: -8px; }
+.theme-moti .ev { background: linear-gradient(rgba(255,250,246,.78), rgba(255,250,246,.78)), url(assets/silk.webp) 50% 50% / 300% auto; border-radius: 4px; padding: 40px 26px 26px; text-align: center; box-shadow: 0 1px 0 #fff inset, 0 18px 34px -22px rgba(90,30,45,.45); outline: 1px solid #ead8cf; outline-offset: -8px; }
 .theme-moti .mo-strand { position: absolute; top: -14px; left: 50%; width: 150px; transform: translateX(-50%); filter: drop-shadow(0 2px 2px rgba(90,40,50,.2)); }
 .theme-moti .ev-body { display: flex; flex-direction: column; gap: 4px; align-items: center; }
 .theme-moti .t-ev-date { color: #a8875a; }
