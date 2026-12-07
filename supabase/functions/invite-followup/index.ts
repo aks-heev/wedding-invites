@@ -55,7 +55,7 @@ function render(i: any, designLabel: string) {
     ? `The families, functions and venue still show sample text. Fill in your details and the invite updates straight away.`
     : `If anything needs changing, you can edit it any time, even after it goes live.`;
   const price = launch
-    ? `When it looks right, you can make it live from the preview page for <b>₹1,999</b>. That is the launch price until 31 December; from 1 January it is ₹3,999.`
+    ? `When it looks right, you can make it live from the preview page for <b>₹999</b>. That is the launch price until 31 December; from 1 January it is ₹3,999.`
     : `When it looks right, you can make it live from the preview page for <b>₹3,999</b>.`;
   const btn = (href: string, label: string, bg: string) =>
     `<a href="${esc(href)}" style="display:inline-block;background:${bg};color:#fff;text-decoration:none;font-weight:bold;padding:12px 20px;border-radius:999px;margin:0 8px 8px 0">${label}</a>`;

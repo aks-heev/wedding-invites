@@ -6,6 +6,8 @@ const SUPABASE_URL = "https://kfrizcbhlfqilkadxfem.supabase.co";
 const ANON = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imtmcml6Y2JobGZxaWxrYWR4ZmVtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTQ4MTcyMjAsImV4cCI6MjExMDM5MzIyMH0.TEnyFBQEAt6MagQuCFUFzQXqrAR329jpR4cRI1W4OL0";
 const SITE = "https://invites.picnicstories.com";
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+// Default track (first in music/tracks.json) for quick-preview drafts saved before they carried music.
+const DEFAULT_MUSIC = { src: "music/sacred-india.mp3", credit: "\"Sacred India\" by Geoff Harvey (Purple Planet Music), CC BY 4.0" };
 
 const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 // JSON safe to drop inside <script>: no "</script>" or HTML comment openers can escape it.
@@ -47,13 +49,15 @@ module.exports = async (req, res) => {
 
   const cfg = row.config;
   const draft = row.status !== "published";
+  // Only quick drafts get the fallback: in a full invite, no music means the customer chose "No music".
+  if (cfg._quick && !cfg.music) cfg.music = DEFAULT_MUSIC;
   if (row.editable) {
     const q = `${encodeURIComponent(slug)}&k=${encodeURIComponent(key)}`;
     // A quick-preview draft (config._quick) shows sample details until the full form is filled in.
     cfg.demoBanner = draft && cfg._quick
       ? { text: "Sample details shown · Tap to finish your invite", href: `/start?edit=${q}` }
       : draft
-      ? { text: "Preview · not live yet · Pay ₹1,999 to make it live", href: `/start?pay=${q}` }
+      ? { text: "Preview · not live yet · Pay ₹999 to make it live", href: `/start?pay=${q}` }
       : { text: "Edit your invite details", href: `/start?edit=${q}` };
   }
   const { bride, groom } = cfg.couple;
@@ -93,6 +97,7 @@ module.exports = async (req, res) => {
 <body>
 <main id="app" class="inv"></main>
 <script>window.INVITE = ${jsonForScript(cfg)};</script>
+${row.editable ? `<script>window.INVITE_SAVE = ${jsonForScript({ url: SUPABASE_URL, anon: ANON, slug, key })};</script>` : ""}
 <script src="themes/${esc(theme)}/theme.js"></script>
 <script src="engine/invite.js"></script>
 </body>

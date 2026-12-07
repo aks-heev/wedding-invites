@@ -6,7 +6,7 @@ Supabase project **Picnic Stories Invites** (`kfrizcbhlfqilkadxfem`, Mumbai). It
 - `invites`: one row per invite. `config` is the object the theme engine renders. Reachable only through functions:
   - `submit_invite` (form), `update_invite` (form, with the private edit key), `get_invite` (page renderer: published to everyone, drafts only with the key).
   - `publish_invite('slug')`: owner only, from the SQL editor (manual override; payment now publishes automatically).
-- `orders`: one row per Razorpay order (`mode` test/live, `status` created/paid, `paid_via` checkout/webhook). Price lives only in `invite_price_paise()` (199900).
+- `orders`: one row per Razorpay order (`mode` test/live, `status` created/paid, `paid_via` checkout/webhook). Price lives only in `invite_price_paise()` (99900 until 31 Dec 2026, then 399900).
   Functions for the edge fns only (service role): `prepare_order`, `record_order`, `mark_order_paid`.
 - Edge functions (`functions/`): `invite-payment` (verify_jwt=true, called from /start) and `invite-razorpay-webhook` (verify_jwt=false, Razorpay signs it).
   Secrets: `RAZORPAY_KEY_ID`, `RAZORPAY_KEY_SECRET`, `RAZORPAY_WEBHOOK_SECRET`, `RESEND_API_KEY`; optional `TEST_ALLOW_PHONES`.

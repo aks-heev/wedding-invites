@@ -226,10 +226,10 @@ input[type=date], input[type=time] { color-scheme:dark; }
     </div>
     <div id="preLive">
       <h1>Your invite is ready to preview</h1>
-      <p class="lede">Only you can see it for now. Check every name, date and time, then pay <span data-price>₹1,999</span> to make it live for your guests.<span data-launch> Launch price until 31 December, then <span data-regular>₹3,999</span>.</span></p>
+      <p class="lede">Only you can see it for now. Check every name, date and time, then pay <span data-price>₹999</span> to make it live for your guests.<span data-launch> Launch price until 31 December, then <span data-regular>₹3,999</span>.</span></p>
       <div class="btns">
         <a class="btn ghost" id="viewLink" href="#">Open my invite</a>
-        <button class="btn primary" type="button" id="payBtn">Pay <span data-price>₹1,999</span> and make it live</button>
+        <button class="btn primary" type="button" id="payBtn">Pay <span data-price>₹999</span> and make it live</button>
         <p class="err" id="payErr" role="alert"></p>
         <a class="btn link" id="waLink" href="#" target="_blank" rel="noopener">Questions? Ask us on WhatsApp</a>
       </div>
@@ -289,8 +289,26 @@ input[type=date], input[type=time] { color-scheme:dark; }
   }
 
   // ---------- designs (loaded from the database, so new designs show up automatically) ----------
-  fetch(SB + "/rest/v1/designs?select=key,label&order=sort", { headers: H }).then(function (r) { return r.json(); }).then(function (ds) {
+  var adArm = null; // design the ad rotation picked for this visitor
+  fetch(SB + "/rest/v1/designs?select=key,label,ad_weight&order=sort", { headers: H }).then(function (r) { return r.json(); }).then(function (ds) {
     var want = qs.get("design");
+    // Ad rotation: people from the invites ad get a design picked by designs.ad_weight (set in Supabase, no deploy).
+    // The pick is kept in this browser so a return visit shows the same design.
+    if (!editSlug && (qs.get("utm_campaign") === "invites_launch_ads" || want === "ad")) {
+      var pool = ds.filter(function (d) { return d.ad_weight > 0; });
+      if (pool.length) {
+        var kept = null; try { kept = localStorage.getItem("tps_ad_arm"); } catch (x) {}
+        var arm = pool.filter(function (d) { return d.key === kept; })[0];
+        if (!arm) {
+          var tot = pool.reduce(function (t, d) { return t + d.ad_weight; }, 0), roll = Math.random() * tot;
+          for (var j = 0; j < pool.length && !arm; j++) { roll -= pool[j].ad_weight; if (roll < 0) arm = pool[j]; }
+          arm = arm || pool[0];
+          try { localStorage.setItem("tps_ad_arm", arm.key); } catch (x) {}
+        }
+        want = arm.key; adArm = arm.key;
+        var fla = document.querySelector("#fullLink a"); if (fla) fla.href = "/start?full=1&design=" + encodeURIComponent(arm.key);
+      } else if (want === "ad") want = null;
+    }
     document.getElementById("designs").innerHTML = ds.map(function (d, i) {
       return '<label class="design"><input type="radio" name="theme" value="' + d.key + '"' + ((want ? want === d.key : i === 0) ? " checked" : "") + ' required>' +
         '<img src="/landing/' + d.key + '.webp" alt="" loading="lazy"><span>' + d.label + '</span><a href="/' + d.key + '" target="_blank" rel="noopener">See sample</a></label>';
@@ -299,6 +317,8 @@ input[type=date], input[type=time] { color-scheme:dark; }
   }).catch(function () { errEl.textContent = "Couldn't load designs. Check your connection and reload."; });
 
   // ---------- music (list lives in /music/tracks.json, so new tracks show up without editing this page) ----------
+  // Default track for new invites (first in tracks.json). Kept here too so the quick step never waits on the fetch.
+  var DEFAULT_MUSIC = { key: "sacred-india", src: "music/sacred-india.mp3", credit: "\"Sacred India\" by Geoff Harvey (Purple Planet Music), CC BY 4.0" };
   var TRACKS = [], preview = new Audio(), previewBtn = null;
   preview.addEventListener("ended", function () { if (previewBtn) previewBtn.textContent = "▶"; });
   fetch("/music/tracks.json").then(function (r) { return r.json(); }).then(function (ts) {
@@ -316,7 +336,8 @@ input[type=date], input[type=time] { color-scheme:dark; }
       };
       box.appendChild(l);
     });
-    if (pendingMusic) { var r = f.querySelector('input[name="music"][value="' + pendingMusic + '"]'); if (r) r.checked = true; }
+    var want = pendingMusic || (editSlug ? "" : DEFAULT_MUSIC.key);
+    if (want) { var r = f.querySelector('input[name="music"][value="' + want + '"]'); if (r) r.checked = true; }
   });
   var pendingMusic = "";
 
@@ -439,7 +460,7 @@ input[type=date], input[type=time] { color-scheme:dark; }
       rsvp: { by: val("rsvpBy") ? dayMonYear(val("rsvpBy")) : "", whatsapp: digits(val("rsvpWa")), formUrl: "", byIso: val("rsvpBy") },
       families: val("families"),
       contacts: contacts,
-      music: (function () { var k = (f.querySelector('input[name="music"]:checked') || {}).value; var t = TRACKS.find(function (x) { return x.key === k; }); return t ? { src: t.src, credit: t.credit } : null; })(),
+      music: (function () { var k = (f.querySelector('input[name="music"]:checked') || {}).value; var t = TRACKS.find(function (x) { return x.key === k; }); return t ? { src: t.src, credit: t.credit } : ""; })(), // "" = chose No music
       _form: { wtime: val("wtime"), invocation: inv, hostSide: side() }
     };
   }
@@ -464,7 +485,8 @@ input[type=date], input[type=time] { color-scheme:dark; }
     if (c.story) { set("stitle", c.story.title); set("stext", c.story.text); photos = (c.story.photos || []).map(function (u) { return { url: u }; }); drawPhotos(); }
     set("rsvpBy", c.rsvp.byIso); set("rsvpWa", c.rsvp.whatsapp);
     var k = c.contacts || []; if (k[0]) { set("c1n", k[0].name); set("c1p", k[0].phone); } if (k[1]) { set("c2n", k[1].name); set("c2p", k[1].phone); }
-    var mk = c.music && c.music.src ? (TRACKS.find(function (x) { return x.src === c.music.src; }) || {}).key || c.music.src.replace(/^.*\/|\.mp3$/g, "") : "";
+    var mk = c.music && c.music.src ? (TRACKS.find(function (x) { return x.src === c.music.src; }) || {}).key || c.music.src.replace(/^.*\/|\.mp3$/g, "")
+      : (c._quick && !c.music ? DEFAULT_MUSIC.key : ""); // older quick drafts had no music: start them on the default
     pendingMusic = mk; var mr = f.querySelector('input[name="music"][value="' + mk + '"]'); if (mr) mr.checked = true;
     evBox.innerHTML = "";
     var yr = (c.date || "").slice(0, 4);
@@ -607,7 +629,7 @@ input[type=date], input[type=time] { color-scheme:dark; }
     c.venue = { name: "Your venue name", address: "Venue address, " + val("city"), mapUrl: "https://maps.google.com/?q=" + encodeURIComponent(val("city")), notes: "", facilities: [] };
     c.rsvp = { by: dayMonYear(addDays(d, -14)), whatsapp: wa, formUrl: "", byIso: "" };
     c.contacts = [{ name: "Family contact", phone: val("youWa") }];
-    c.story = null; c.music = null; c._quick = true;
+    c.story = null; c.music = { src: DEFAULT_MUSIC.src, credit: DEFAULT_MUSIC.credit }; c._quick = true;
     return c;
   }
   // Editing a quick draft: keep what they typed, empty every sample field so they fill in their own.
@@ -648,7 +670,7 @@ input[type=date], input[type=time] { color-scheme:dark; }
         try {
           var src = JSON.parse(localStorage.getItem("tps_src") || "null");
           if (src && src.source) await fetch(SB + "/rest/v1/rpc/set_invite_source", { method: "POST", headers: Object.assign({ "Content-Type": "application/json" }, H),
-            body: JSON.stringify({ p_slug: slug, p_key: key, p_source: src.source, p_medium: src.medium, p_campaign: src.campaign, p_landing: src.landing }) }).catch(function () {});
+            body: JSON.stringify({ p_slug: slug, p_key: key, p_source: src.source, p_medium: src.medium, p_campaign: src.campaign, p_landing: adArm ? "/start/ad-" + adArm : src.landing }) }).catch(function () {});
         } catch (x2) {}
       }
       if (!editSlug) window.tpsTrack && window.tpsTrack("Lead", { content_name: cfg.theme || "" }, "lead-" + slug);

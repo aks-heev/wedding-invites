@@ -82,7 +82,7 @@ section { padding: 96px 0; }
 /* Designs */
 .designs-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; }
 .designs-head > p { max-width: 340px; font-size: 15px; color: var(--body); }
-.designs { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 20px; margin-top: 44px; }
+.designs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 20px; margin-top: 44px; }
 .design { display: flex; flex-direction: column; gap: 12px; text-decoration: none; color: var(--ink); }
 .design img { width: 100%; aspect-ratio: 300 / 649; object-fit: cover; object-position: top; border-radius: 14px; border: 1px solid var(--rule); }
 .design b { display: block; font-family: var(--f-serif); font-weight: 400; font-size: 20px; }
@@ -213,7 +213,7 @@ footer .credit { flex-basis: 100%; }
       <p class="lede">Guests open it on WhatsApp: every function, the venue on a map, a countdown and RSVP.<span class="more"> Your preview is ready the moment you fill the form. Pay only when it's right.</span></p>
       <div class="hero-act">
         <a class="btn btn-white" href="/start">Make your invite, free preview</a>
-        <p class="hero-price"><b data-price>₹1,999</b> per wedding<span data-launch>, launch price until 31&nbsp;December</span></p>
+        <p class="hero-price"><b data-price>₹999</b> per wedding<span data-launch>, launch price until 31&nbsp;December</span></p>
       </div>
     </div>
     <div class="hero-phone">
@@ -247,7 +247,7 @@ footer .credit { flex-basis: 100%; }
         <p class="kicker">The designs</p>
         <h2 class="h2" id="designs-h">Open one on your phone and scroll it like a guest.</h2>
       </div>
-      <p>The artwork comes from public-domain works in The Metropolitan Museum of Art's collection.</p>
+      <p>Most artwork comes from public-domain works in The Metropolitan Museum of Art's collection; Kolam, Mitti, Noor and Bambai are drawn by us.</p>
     </div>
     <div class="designs">
       <a class="design" href="/darbar"><img src="/landing/darbar.webp" alt="Darbar sample invite: carved palace doors" loading="lazy"><span><b>Darbar</b><small>Carved Mughal doors swing open onto a royal court painting.</small><em>Open the sample →</em></span></a>
@@ -256,6 +256,10 @@ footer .credit { flex-basis: 100%; }
       <a class="design" href="/boho"><img src="/landing/boho.webp" alt="Boho sample invite: wax-sealed envelope" loading="lazy"><span><b>Boho</b><small>A wax-sealed envelope your guests tap to open.</small><em>Open the sample →</em></span></a>
       <a class="design" href="/punjabi"><img src="/landing/punjabi.webp" alt="Phulkari sample invite: embroidered chunni" loading="lazy"><span><b>Phulkari</b><small>An 1800s phulkari lifts away like a chunni.</small><em>Open the sample →</em></span></a>
       <a class="design" href="/jharokha"><img src="/landing/jharokha.webp" alt="Jharokha sample invite: sandstone jali" loading="lazy"><span><b>Jharokha</b><small>Step through a carved sandstone jali to a cream arch.</small><em>Open the sample →</em></span></a>
+      <a class="design" href="/kolam"><img src="/landing/kolam.webp" alt="Kolam sample invite: rice-flour kolam on green silk" loading="lazy"><span><b>Kolam</b><small>A one-line kolam draws itself under a mango-leaf thoranam.</small><em>Open the sample →</em></span></a>
+      <a class="design" href="/mitti"><img src="/landing/mitti.webp" alt="Mitti sample invite: terracotta sun over sage hills" loading="lazy"><span><b>Mitti</b><small>Sage and terracotta; a sun rises behind your names.</small><em>Open the sample →</em></span></a>
+      <a class="design" href="/noor"><img src="/landing/noor.webp" alt="Noor sample invite: gold foil monogram" loading="lazy"><span><b>Noor</b><small>Your initials in gold foil, under frosted vellum.</small><em>Open the sample →</em></span></a>
+      <a class="design" href="/bambai"><img src="/landing/bambai.webp" alt="Bambai sample invite: Art Deco marquee arch" loading="lazy"><span><b>Bambai</b><small>Art Deco brass and emerald; the marquee lights up.</small><em>Open the sample →</em></span></a>
     </div>
   </div>
 </section>
@@ -278,7 +282,7 @@ footer .credit { flex-basis: 100%; }
   <div class="wrap price-grid">
     <div>
       <p class="kicker">Price<span data-launch> · launch offer</span></p>
-      <h2 class="big" id="price-h" data-price>₹1,999</h2>
+      <h2 class="big" id="price-h" data-price>₹999</h2>
       <p style="font-size:19px">per wedding, paid once<span data-launch>, for invites paid on or before 31 December. From 1 January the price is <span data-regular>₹3,999</span></span>.</p>
       <div class="acts">
         <a class="btn btn-white" href="/start">Make your invite</a>
@@ -322,7 +326,7 @@ footer .credit { flex-basis: 100%; }
       <a href="/delivery">Delivery</a>
       <a href="/contact">Contact</a>
     </nav>
-    <p class="credit">Artwork in the designs comes from public-domain works in The Metropolitan Museum of Art's Open Access collection.</p>
+    <p class="credit">Artwork in most of the designs comes from public-domain works in The Metropolitan Museum of Art's Open Access collection.</p>
   </div>
 </footer>
 
@@ -339,6 +343,10 @@ footer .credit { flex-basis: 100%; }
       <button type="button" data-d="boho">Boho</button>
       <button type="button" data-d="punjabi">Phulkari</button>
       <button type="button" data-d="jharokha">Jharokha</button>
+      <button type="button" data-d="kolam">Kolam</button>
+      <button type="button" data-d="mitti">Mitti</button>
+      <button type="button" data-d="noor">Noor</button>
+      <button type="button" data-d="bambai">Bambai</button>
     </div>
     <a class="btn" id="pv-use" href="/start?design=darbar">Use this design</a>
     <a class="pv-full" id="pv-full" href="/darbar">Open full screen ↗</a>
@@ -349,7 +357,7 @@ footer .credit { flex-basis: 100%; }
 <script>
 (function () {
   var dlg = document.getElementById("pv"), frame = document.getElementById("pv-frame");
-  var names = { darbar: "Darbar", phool: "Phool", utsav: "Utsav", boho: "Boho", punjabi: "Phulkari", jharokha: "Jharokha" };
+  var names = { darbar: "Darbar", phool: "Phool", utsav: "Utsav", boho: "Boho", punjabi: "Phulkari", jharokha: "Jharokha", kolam: "Kolam", mitti: "Mitti", noor: "Noor", bambai: "Bambai" };
   var wide = window.matchMedia("(min-width: 700px)");
   function fit() { var s = Math.min(1, (window.innerHeight - 48) / 868); dlg.style.setProperty("--s", s.toFixed(3)); }
   function show(d) {
@@ -360,7 +368,7 @@ footer .credit { flex-basis: 100%; }
     document.getElementById("pv-use").href = "/start?design=" + d;
     dlg.querySelectorAll("[data-d]").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.d === d); });
   }
-  document.querySelectorAll("a[href='/darbar'], a[href='/phool'], a[href='/utsav'], a[href='/boho'], a[href='/punjabi'], a[href='/jharokha']").forEach(function (a) {
+  document.querySelectorAll("a[href='/darbar'], a[href='/phool'], a[href='/utsav'], a[href='/boho'], a[href='/punjabi'], a[href='/jharokha'], a[href='/kolam'], a[href='/mitti'], a[href='/noor'], a[href='/bambai']").forEach(function (a) {
     if (a.id === "pv-full") return;
     a.addEventListener("click", function (e) {
       if (!wide.matches || typeof dlg.showModal !== "function") return;

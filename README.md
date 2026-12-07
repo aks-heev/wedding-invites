@@ -1,6 +1,6 @@
 # The Picnic Stories Invites
 
-Done-for-you wedding invite websites at invites.picnicstories.com. ₹1,999 per wedding, paid online on the preview screen; payment makes the invite live.
+Done-for-you wedding invite websites at invites.picnicstories.com. ₹999 per wedding, paid online on the preview screen; payment makes the invite live.
 
 ## What's here
 
@@ -15,7 +15,7 @@ Done-for-you wedding invite websites at invites.picnicstories.com. ₹1,999 per 
 
 ## Payments (Razorpay)
 
-`/start` shows a "Pay ₹1,999" button once the preview is made (also reachable from the preview banner: `/start?pay=<slug>&k=<key>`).
+`/start` shows a "Pay ₹999" button once the preview is made (also reachable from the preview banner: `/start?pay=<slug>&k=<key>`).
 Flow: edge fn `invite-payment` (create order, amount from the database) -> Razorpay checkout -> `invite-payment` verify -> `mark_order_paid` publishes the invite.
 `invite-razorpay-webhook` (payment.captured) does the same if the customer closes the tab. Both are safe to run twice.
 Policy pages Razorpay needs: `/terms`, `/privacy`, `/refunds`, `/delivery`, `/contact`.
