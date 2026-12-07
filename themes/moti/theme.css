@@ -13,7 +13,7 @@ html[data-theme="moti"] { --page: #3b1420; }
   background: conic-gradient(from 0deg, rgba(255,214,222,.0), rgba(255,214,222,.55), rgba(214,232,246,.45), rgba(240,232,206,.5), rgba(226,214,246,.45), rgba(255,214,222,.0)); filter: blur(40px); }
 .mo-stage { position: absolute; left: 0; right: 0; top: 8%; margin: 0 auto; width: min(360px, 90vw); aspect-ratio: 320 / 360; }
 .mo-mala { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 2px 2px rgba(90,40,50,.18)); }
-.mo-pearl { position: absolute; left: 21%; top: 18.67%; width: 58%; aspect-ratio: 1; border-radius: 50%; display: flex; align-items: center; justify-content: center; gap: 4px; will-change: transform;
+.mo-pearl { position: absolute; left: 19%; top: 16.89%; width: 62%; aspect-ratio: 1; border-radius: 50%; display: flex; align-items: center; justify-content: center; gap: 4px; will-change: transform;
   background: radial-gradient(circle at 34% 28%, #fff 0 10%, rgba(255,255,255,0) 30%), radial-gradient(circle at 50% 50%, #fbf4f1 0%, #efdfda 58%, #d7bdb8 86%, #bd9e9b 100%);
   box-shadow: inset -14px -18px 30px rgba(150,100,105,.28), inset 10px 10px 24px rgba(255,255,255,.8), 0 18px 34px -10px rgba(90,30,45,.45); }
 .mo-pearl::after { content: ""; position: absolute; inset: 0; border-radius: 50%; mix-blend-mode: soft-light; opacity: .7;

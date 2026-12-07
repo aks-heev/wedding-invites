@@ -32,7 +32,7 @@
       <rect x="6" y="6" width="328" height="328" rx="6" fill="none" stroke="url(#cb-stone)" stroke-width="10"/>
       ${plots}
       <g class="cb-ch-bed" stroke="#d8cdb0" stroke-width="14" stroke-linecap="square"><path d="M170 30V310M30 170H310"/></g>
-      <g class="cb-water" stroke="url(#cb-water)" stroke-width="9" fill="none"><path pathLength="1" d="M170 140V30"/><path pathLength="1" d="M170 200V310"/><path pathLength="1" d="M140 170H30"/><path pathLength="1" d="M200 170H310"/></g>
+      <g class="cb-water" stroke="#86bfcf" stroke-width="9" fill="none"><path pathLength="1" d="M170 140V30"/><path pathLength="1" d="M170 200V310"/><path pathLength="1" d="M140 170H30"/><path pathLength="1" d="M200 170H310"/></g>
       ${trees}${roses}
       <path d="${oct}Z" fill="#e8dcc0" stroke="#c98a6b" stroke-width="3" transform="translate(170 170) scale(1.25) translate(-170 -170)"/>
       <path class="cb-pool" d="${oct}Z" fill="url(#cb-water)"/>
