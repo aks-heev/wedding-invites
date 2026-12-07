@@ -41,7 +41,7 @@
         .fromTo(".mo-bg", { rotationX: 14, scale: 1.16, y: 30 }, { rotationX: 0, scale: 1.02, y: 0, duration: 1, ease: "power2.out" }, 0)
         .fromTo(".mo-light", { xPercent: -120 }, { xPercent: 120, duration: 1, ease: "none" }, 0)
         .fromTo(".mo-ring", { xPercent: -50, yPercent: -50, scale: 0.94 }, { xPercent: -50, yPercent: -50, scale: 1, duration: 1 }, 0)
-        .fromTo(".mo-foot", { y: 30, opacity: 0.6 }, { y: 0, opacity: 1, duration: 0.6 }, 0);
+        .fromTo(".mo-foot", { y: 0 }, { y: -16, duration: 0.6 }, 0);
       ctx.reveal(".theme-moti .ev", (el, i) => ({ y: 40, rx: 24, p: 900, o: "50% 0%", d: 0.8, ease: "out3", stagger: 90 }));
     },
     still() {}
