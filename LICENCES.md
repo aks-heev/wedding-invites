@@ -79,3 +79,9 @@ The Met Open Access, CC0.
 | themes/jharokha/assets/glass.webp | Glass | [9921](https://www.metmuseum.org/art/collection/search/9921) |
 | themes/jharokha/assets/temple.webp | Photograph of the Harmandir Sahib, Amritsar | [287671](https://www.metmuseum.org/art/collection/search/287671) |
 | themes/jharokha/assets/navy.webp, flowers.webp | Generated or derived in code for this project. | — |
+
+## Moti, Chikan, Diya and Charbagh designs
+
+Moti, Chikan and Diya each use one image made for this project with an AI image generator on ElevenLabs: `themes/moti/assets/silk.webp` (pearl and lotus embroidery on silk), `themes/chikan/assets/muslin.webp` (chikankari wreath on muslin) and `themes/diya/assets/diyas.webp` (clay diyas on velvet). The prompts described original scenes; no other site's images were used as input. They were made on an ElevenLabs free plan: check that plan's terms allow commercial use before these designs go on sale, or regenerate them on a paid plan. Charbagh has no image files: its garden is drawn as SVG and CSS in `themes/charbagh/theme.js`. The countdown, ring, pearl strand, buti and lamp motifs on the other three are SVG and CSS written here. `landing/<name>.webp` and `og/<name>.jpg` are screenshots of these pages (`_tools/og-new.html` renders the link-preview cards). The moods take loose inspiration from categories other invite sites offer (pearl, lace, candlelight, garden, textured 3D covers); no layout, artwork, wording, animation or code was copied from any of them.
+
+Fonts are Google Fonts (SIL Open Font License): Playfair Display, Pinyon Script, Mulish, Gilda Display, Alex Brush, Karla, Marcellus, Tangerine, Nunito Sans, Cormorant Garamond, Italianno, Figtree, Tiro Devanagari Hindi.

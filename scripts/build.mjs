@@ -8,7 +8,7 @@ import vm from "node:vm";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, "$1")), "..");
 const SITE = (process.env.SITE_URL || "https://invites.picnicstories.com").replace(/\/$/, "");
-const THEMES = ["darbar", "phool", "utsav", "boho", "punjabi", "jharokha"];
+const THEMES = ["darbar", "phool", "utsav", "boho", "punjabi", "jharokha", "moti", "chikan", "diya", "charbagh"];
 const SAMPLE_SLUGS = new Set(THEMES); // the three public sample pages
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));

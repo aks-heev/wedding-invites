@@ -1,0 +1,56 @@
+.theme-diya {
+  --page: #090c26; --bg: #121637; --ink: #f6e7c8; --muted: #c3b593; --accent: #f2a93b; --line: rgba(242,169,59,.3);
+  --card: #1b2050; --card-ink: #f6e7c8; --btn: #f2a93b; --btn-ink: #121637;
+  --f-display: "Marcellus", Georgia, serif; --f-script: "Tangerine", cursive; --f-body: "Nunito Sans", "Segoe UI", sans-serif;
+}
+html[data-theme="diya"] { --page: #090c26; }
+.theme-diya .label { color: #e8b15a; }
+
+.dy-opener { background: linear-gradient(#090c26 0%, #0e1236 60%); color: var(--ink); }
+.dy-stars { position: absolute; left: 0; right: 0; top: 0; height: 50%; opacity: .8; animation: dy-twinkle 6s ease-in-out infinite alternate;
+  background-image: radial-gradient(1.2px 1.2px at 12% 18%, #fff 50%, transparent 51%), radial-gradient(1px 1px at 28% 8%, #fff 50%, transparent 51%),
+    radial-gradient(1.4px 1.4px at 44% 22%, #ffe9b8 50%, transparent 51%), radial-gradient(1px 1px at 63% 11%, #fff 50%, transparent 51%),
+    radial-gradient(1.2px 1.2px at 81% 20%, #fff 50%, transparent 51%), radial-gradient(1px 1px at 92% 6%, #ffe9b8 50%, transparent 51%),
+    radial-gradient(1px 1px at 7% 40%, #fff 50%, transparent 51%), radial-gradient(1.2px 1.2px at 95% 38%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 18% 52%, #ffe9b8 50%, transparent 51%), radial-gradient(1px 1px at 86% 55%, #fff 50%, transparent 51%); }
+@keyframes dy-twinkle { to { opacity: .45; } }
+.dy-warm { position: absolute; inset: 0; opacity: 0; pointer-events: none; mix-blend-mode: screen; background: radial-gradient(ellipse 90% 55% at 50% 72%, rgba(255,150,50,.32), rgba(255,120,40,.1) 55%, transparent 80%); will-change: opacity; }
+.dy-head { position: absolute; z-index: 2; left: 0; right: 0; top: 7%; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px; padding: 0 24px; will-change: transform; }
+.dy-sv { font-size: 20px; color: var(--accent); }
+.dy-names { font-family: "Tangerine", cursive; font-weight: 700; font-size: 76px; line-height: .9; color: #fff1d0; display: flex; flex-direction: column; align-items: center; text-shadow: 0 0 24px rgba(255,170,60,.35); }
+.dy-names em { font-family: "Marcellus", serif; font-style: normal; font-size: 22px; color: var(--accent); margin: 2px 0; }
+.dy-rule { display: flex; align-items: center; gap: 8px; margin: 10px 0 4px; }
+.dy-rule i { width: 54px; height: 1px; background: linear-gradient(90deg, transparent, #c9973f); }
+.dy-rule i:last-child { transform: scaleX(-1); }
+.dy-rule b { width: 8px; height: 8px; background: #f2a93b; transform: rotate(45deg); }
+.dy-date { font-family: "Marcellus", serif; font-size: 19px; letter-spacing: .04em; }
+.dy-city { font-size: 13px; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); }
+.dy-opener .countdown { max-width: 290px; margin-top: 10px; gap: 8px; }
+.dy-opener .countdown div { border: 1px solid rgba(242,169,59,.4); border-radius: 12px; background: rgba(255,255,255,.04); padding: 10px 0 8px; }
+.dy-opener .countdown b { font-family: "Marcellus", serif; font-size: 26px; color: #ffcf6b; }
+.dy-opener .countdown span { font-size: 10px; color: var(--muted); }
+.dy-scene { position: absolute; left: 0; right: 0; bottom: 0; height: 58%; overflow: hidden; }
+.dy-photo { position: absolute; inset: 0; background-size: cover; background-position: 57% 100%; transform-origin: 50% 85%; will-change: transform, filter; }
+.dy-scene::after { content: ""; position: absolute; inset: 0; background: linear-gradient(#0e1236 0%, rgba(14,18,54,.6) 22%, rgba(14,18,54,0) 48%); }
+@keyframes dy-flicker { 0%, 100% { opacity: 1; } 40% { opacity: .82; } 70% { opacity: .95; } }
+.dy-hint { position: absolute; left: 0; right: 0; bottom: 20px; z-index: 2; text-shadow: 0 1px 6px rgba(0,0,0,.7); text-align: center; font-size: 11px; font-weight: 700; letter-spacing: .28em; text-transform: uppercase; color: #e8b15a; }
+@media (max-height: 740px) { .dy-head { top: 5%; } .dy-names { font-size: 60px; } .dy-scene { height: 52%; } }
+
+.theme-diya .t-names-inline { font-family: "Tangerine", cursive; font-weight: 700; font-size: 64px; line-height: 1; color: #ffcf6b; }
+.theme-diya .t-amp { font-family: "Marcellus", serif; font-size: .4em; }
+.theme-diya .t-deva-label { color: var(--accent); font-size: 20px; }
+.theme-diya .muted { color: var(--muted); }
+.theme-diya .ev { border-radius: 16px; padding: 48px 24px 24px; text-align: center; border: 1px solid rgba(242,169,59,.28); box-shadow: 0 20px 40px -24px rgba(0,0,0,.8), inset 0 1px 0 rgba(255,220,150,.08); }
+.theme-diya .dy-mini { position: absolute; top: -26px; left: 50%; width: 62px; margin-left: -31px; overflow: visible; }
+.theme-diya .dy-mflame { transform-box: fill-box; transform-origin: 50% 100%; animation: dy-flicker 1.6s ease-in-out infinite; }
+.theme-diya .ev-body { display: flex; flex-direction: column; gap: 4px; align-items: center; }
+.theme-diya .t-ev-date { color: #e8b15a; }
+.theme-diya .t-ev-name { font-family: "Marcellus", serif; font-size: 30px; color: #fff1d0; }
+.theme-diya .t-ev-hi { display: block; font-size: 17px; color: var(--accent); }
+.theme-diya .photo { background: #1b2050; color: var(--muted); border: 1px solid rgba(242,169,59,.3); }
+.theme-diya .t-story { background: #161b45; }
+.theme-diya .t-venue { background: #1b1f4c; }
+.theme-diya .t-rsvp { background: radial-gradient(ellipse 90% 70% at 50% 100%, rgba(255,150,50,.18), transparent 70%); }
+.theme-diya .t-footer { background: #0e1130; }
+.theme-diya .t-footer-hi { color: var(--accent); font-size: 26px; }
+.theme-diya .credit { background: #0e1130; margin: 0; color: var(--muted); }
